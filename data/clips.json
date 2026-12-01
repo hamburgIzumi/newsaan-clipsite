@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-01 00:50:42",
-  "total_count": 2369,
+  "updated_at": "2026-12-01 16:05:01",
+  "total_count": 2371,
   "clips": [
     {
       "id": "FunnySingleRadishPipeHype-51MWLb_2xNiOI3W5",
       "title": "極限状態",
       "game_name": "VALORANT",
-      "view_count": 39,
+      "view_count": 46,
       "created_at": "2026-11-29T18:37:26Z",
       "duration": "0:39",
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/110eef30-9e3a-4ea6-8177-ee68a54cc91d/landscape/thumb/thumb-0000000000-480x272.jpg",
@@ -17,7 +17,7 @@
       "id": "CrowdedAnnoyingMeerkatPRChase--ScHmBrTbGz9PdGu",
       "title": "君の名は。",
       "game_name": "VALORANT",
-      "view_count": 16,
+      "view_count": 19,
       "created_at": "2026-11-29T18:56:29Z",
       "duration": "0:28",
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e9ff82cd-2eec-4115-9668-caf51c8e89fa/landscape/thumb/thumb-0000000000-480x272.jpg",
@@ -377,17 +377,6 @@
       "creator_name": "ちなちゃんねるぅ"
     },
     {
-      "id": "SmoothImportantDogBCouch-tNLgI__mFD0rzfmE",
-      "title": "そう、だから私がモンスターハンターワイルズ",
-      "game_name": "FINAL FANTASY XIV ONLINE",
-      "view_count": 9,
-      "created_at": "2026-09-22T22:04:10Z",
-      "duration": "0:16",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b629d4cc-2b2e-48ad-882b-50fadf6703f7/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "SmoothImportantDogBCouch-tNLgI__mFD0rzfmE",
-      "creator_name": "ながやまめめ"
-    },
-    {
       "id": "PlausibleCrackyPenguinTooSpicy-7VnONPmYGz15Pw1M",
       "title": "アナタヲアイシテル",
       "game_name": "Silent Still II",
@@ -397,6 +386,17 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9ea604e3-ef22-4392-bb1c-a094c12fe138/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "PlausibleCrackyPenguinTooSpicy-7VnONPmYGz15Pw1M",
       "creator_name": "ちなちゃんねるぅ"
+    },
+    {
+      "id": "SmoothImportantDogBCouch-tNLgI__mFD0rzfmE",
+      "title": "そう、だから私がモンスターハンターワイルズ",
+      "game_name": "FINAL FANTASY XIV ONLINE",
+      "view_count": 9,
+      "created_at": "2026-09-22T22:04:10Z",
+      "duration": "0:16",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b629d4cc-2b2e-48ad-882b-50fadf6703f7/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "SmoothImportantDogBCouch-tNLgI__mFD0rzfmE",
+      "creator_name": "ながやまめめ"
     },
     {
       "id": "AbstemiousSpinelessGorillaStinkyCheese-rvOndIoLms0FnISL",
@@ -685,17 +685,6 @@
       "creator_name": "ebisun777"
     },
     {
-      "id": "KindThirstyOstrichWOOP-5gWsgHpLw1bHPhDl",
-      "title": "下手すぎました、すみません",
-      "game_name": "FINAL FANTASY XIV ONLINE",
-      "view_count": 4,
-      "created_at": "2026-09-14T12:51:18Z",
-      "duration": "0:48",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/fe9e8548-cabb-4bf0-bcaa-93223b707702/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "KindThirstyOstrichWOOP-5gWsgHpLw1bHPhDl",
-      "creator_name": "ebisun777"
-    },
-    {
       "id": "TenderFairFrogYouWHY-7xFj6w5Itf7ryczZ",
       "title": "くらやみ、あんこく",
       "game_name": "FINAL FANTASY XIV ONLINE",
@@ -705,6 +694,17 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/1a040211-53cd-40e2-9dff-bc3917a2db6f/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "TenderFairFrogYouWHY-7xFj6w5Itf7ryczZ",
       "creator_name": "たっ"
+    },
+    {
+      "id": "KindThirstyOstrichWOOP-5gWsgHpLw1bHPhDl",
+      "title": "下手すぎました、すみません",
+      "game_name": "FINAL FANTASY XIV ONLINE",
+      "view_count": 4,
+      "created_at": "2026-09-14T12:51:18Z",
+      "duration": "0:48",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/fe9e8548-cabb-4bf0-bcaa-93223b707702/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "KindThirstyOstrichWOOP-5gWsgHpLw1bHPhDl",
+      "creator_name": "ebisun777"
     },
     {
       "id": "PricklyFunnyPangolinKappaWealth-mxTC5lrqzJmbnjy_",
@@ -1268,17 +1268,6 @@
       "creator_name": "ebisun777"
     },
     {
-      "id": "FriendlyCrypticPelicanKappaClaus-8_X7xsCRYPtv_VGa",
-      "title": "そもそもいねぇんだよ",
-      "game_name": "Dead by Daylight",
-      "view_count": 10,
-      "created_at": "2026-07-12T11:21:59Z",
-      "duration": "0:59",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a96dbc63-32bb-4162-ad18-6e474f649c73/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "FriendlyCrypticPelicanKappaClaus-8_X7xsCRYPtv_VGa",
-      "creator_name": "ebisun777"
-    },
-    {
       "id": "FantasticNastyPotatoTBTacoRight-loZ9nzQzX14jAdyt",
       "title": "自分の言い間違いで過去の記憶を思い出しアンニュイになるnewsaan",
       "game_name": "Apex Legends",
@@ -1288,6 +1277,17 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/3ed6020e-32fe-4499-a5a0-caa3da6765cf/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "FantasticNastyPotatoTBTacoRight-loZ9nzQzX14jAdyt",
       "creator_name": "amatsuki_ama"
+    },
+    {
+      "id": "FriendlyCrypticPelicanKappaClaus-8_X7xsCRYPtv_VGa",
+      "title": "そもそもいねぇんだよ",
+      "game_name": "Dead by Daylight",
+      "view_count": 10,
+      "created_at": "2026-07-12T11:21:59Z",
+      "duration": "0:59",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a96dbc63-32bb-4162-ad18-6e474f649c73/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "FriendlyCrypticPelicanKappaClaus-8_X7xsCRYPtv_VGa",
+      "creator_name": "ebisun777"
     },
     {
       "id": "AbrasiveSweetPanDerp-MxFa5Y_c10cFyyyy",
@@ -1312,17 +1312,6 @@
       "creator_name": "amatsuki_ama"
     },
     {
-      "id": "RoundSpunkyTubersHeyGirl-Ws3J2TZE1Nao4pV8",
-      "title": "きた！！！！！！！！",
-      "game_name": "FINAL FANTASY XIV ONLINE",
-      "view_count": 8,
-      "created_at": "2026-07-25T12:26:13Z",
-      "duration": "0:47",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/23ce882f-9be1-4131-a0e4-b57680994aa7/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "RoundSpunkyTubersHeyGirl-Ws3J2TZE1Nao4pV8",
-      "creator_name": "p0nk0xx"
-    },
-    {
       "id": "CleverAttractiveDurianJebaited-O500Tl5FrBckoZ8T",
       "title": "急に日本人出してくる",
       "game_name": "Dead by Daylight",
@@ -1332,6 +1321,17 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c4838e53-1d35-4c98-8267-591037434432/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "CleverAttractiveDurianJebaited-O500Tl5FrBckoZ8T",
       "creator_name": "ebisun777"
+    },
+    {
+      "id": "RoundSpunkyTubersHeyGirl-Ws3J2TZE1Nao4pV8",
+      "title": "きた！！！！！！！！",
+      "game_name": "FINAL FANTASY XIV ONLINE",
+      "view_count": 8,
+      "created_at": "2026-07-25T12:26:13Z",
+      "duration": "0:47",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/23ce882f-9be1-4131-a0e4-b57680994aa7/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "RoundSpunkyTubersHeyGirl-Ws3J2TZE1Nao4pV8",
+      "creator_name": "p0nk0xx"
     },
     {
       "id": "NaiveChillyGiraffeGivePLZ-Je0uQhyUpx5mpCXL",
@@ -1480,7 +1480,7 @@
       "id": "VivaciousAltruisticPuffinRaccAttack-yfbYdnugSRdo9kZ0",
       "title": "人様の唇を見てべろちゅーしたくなっちゃった人",
       "game_name": "FINAL FANTASY XIV ONLINE",
-      "view_count": 106,
+      "view_count": 107,
       "created_at": "2026-06-23T19:49:32Z",
       "duration": "0:04",
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/aa243d38-2d9e-4b0b-a8b0-48f1ad1131c3/landscape/thumb/thumb-0000000000-480x272.jpg",
@@ -1519,17 +1519,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/73a7d7b4-e561-4cb6-b456-491688c8929c/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "AnimatedCoyBeaverKappaRoss-AOESsFmxNiSXfCcS",
       "creator_name": "たっ"
-    },
-    {
-      "id": "UgliestAmusedChipmunkNinjaGrumpy-r6hXwEXFVkZXuAtb",
-      "title": "くさっ",
-      "game_name": "FINAL FANTASY XIV ONLINE",
-      "view_count": 16,
-      "created_at": "2026-06-03T20:29:45Z",
-      "duration": "0:30",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/50edf622-549e-4c1d-a145-825bc6df924d/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "UgliestAmusedChipmunkNinjaGrumpy-r6hXwEXFVkZXuAtb",
-      "creator_name": "Hope_Yeager"
     },
     {
       "id": "ShakingShortDootPoooound-P3D_juFVkIiDZcAz",
@@ -1752,17 +1741,6 @@
       "creator_name": "じぇーん"
     },
     {
-      "id": "PerfectHardMeerkatDansGame-mkA0ahWRLH5YeNNT",
-      "title": "パーソナルトレーナー",
-      "game_name": "Apex Legends",
-      "view_count": 3,
-      "created_at": "2026-06-09T14:13:11Z",
-      "duration": "0:04",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e6141918-ae3a-4aaf-851f-4fc15165deae/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "PerfectHardMeerkatDansGame-mkA0ahWRLH5YeNNT",
-      "creator_name": "愛男"
-    },
-    {
       "id": "LaconicWimpyAardvarkTheThing-J23HPTYmicQzijk7",
       "title": "Get you！のニュー2",
       "game_name": "Dead by Daylight",
@@ -1772,6 +1750,17 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/6a22c531-f887-472e-ba55-18a98382f3a6/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "LaconicWimpyAardvarkTheThing-J23HPTYmicQzijk7",
       "creator_name": "さぁうぅ"
+    },
+    {
+      "id": "PerfectHardMeerkatDansGame-mkA0ahWRLH5YeNNT",
+      "title": "パーソナルトレーナー",
+      "game_name": "Apex Legends",
+      "view_count": 3,
+      "created_at": "2026-06-09T14:13:11Z",
+      "duration": "0:04",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e6141918-ae3a-4aaf-851f-4fc15165deae/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "PerfectHardMeerkatDansGame-mkA0ahWRLH5YeNNT",
+      "creator_name": "愛男"
     },
     {
       "id": "SmallAmazingTriangleDuDudu-fC_F8WCDER7D_Irp",
@@ -1904,6 +1893,17 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/1970ee99-1e82-48b7-92c1-1a0d2bffeaf8/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "AstuteFantasticSageOSkomodo-9cYCsch5RA1Eg3Ga",
       "creator_name": "たけうっちゃん"
+    },
+    {
+      "id": "UgliestAmusedChipmunkNinjaGrumpy-r6hXwEXFVkZXuAtb",
+      "title": "くさっ",
+      "game_name": "FINAL FANTASY XIV ONLINE",
+      "view_count": 16,
+      "created_at": "2026-06-03T20:29:45Z",
+      "duration": "0:30",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/50edf622-549e-4c1d-a145-825bc6df924d/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "UgliestAmusedChipmunkNinjaGrumpy-r6hXwEXFVkZXuAtb",
+      "creator_name": "Hope_Yeager"
     },
     {
       "id": "RamshackleSmoggyParrotDogFace-Zndld_ICmoBsZK2B",
@@ -3237,17 +3237,6 @@
       "creator_name": "お気楽品行方正おじさん"
     },
     {
-      "id": "DifficultObservantWasabiAllenHuhu-yzSASzIorOWFTUht",
-      "title": "キツすぎて滅",
-      "game_name": "Resident Evil 6",
-      "view_count": 2,
-      "created_at": "2026-03-06T11:52:20Z",
-      "duration": "0:55",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/357090a8-8b80-4557-bf95-30534177bd75/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "DifficultObservantWasabiAllenHuhu-yzSASzIorOWFTUht",
-      "creator_name": "ebisun777"
-    },
-    {
       "id": "ResourcefulShinyMomBCWarrior-HhT82L8Bkr6QEnhP",
       "title": "違うルートとは",
       "game_name": "ELDEN RING",
@@ -3256,6 +3245,17 @@
       "duration": "0:14",
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7f8efd35-05da-420a-802f-920b09d5ecb0/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "ResourcefulShinyMomBCWarrior-HhT82L8Bkr6QEnhP",
+      "creator_name": "ebisun777"
+    },
+    {
+      "id": "DifficultObservantWasabiAllenHuhu-yzSASzIorOWFTUht",
+      "title": "キツすぎて滅",
+      "game_name": "Resident Evil 6",
+      "view_count": 2,
+      "created_at": "2026-03-06T11:52:20Z",
+      "duration": "0:55",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/357090a8-8b80-4557-bf95-30534177bd75/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "DifficultObservantWasabiAllenHuhu-yzSASzIorOWFTUht",
       "creator_name": "ebisun777"
     },
     {
@@ -3754,17 +3754,6 @@
       "creator_name": "ebisun777"
     },
     {
-      "id": "HappySarcasticJuiceGingerPower-VwYWFQErW2b8v6o1",
-      "title": "さすが　にゅさん",
-      "game_name": "Escape from Tarkov",
-      "view_count": 5,
-      "created_at": "2026-01-04T19:03:26Z",
-      "duration": "0:32",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/bdbf503d-ee7f-42e3-9f8e-20358c483ece/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "HappySarcasticJuiceGingerPower-VwYWFQErW2b8v6o1",
-      "creator_name": "まのり"
-    },
-    {
       "id": "AlertTalentedNewtOSkomodo-54w8xGOl_vTyeADa",
       "title": "初見さんにタルおじしつつ華麗にパンストをかぶるにゅー",
       "game_name": "Escape from Tarkov",
@@ -3818,17 +3807,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/bf921651-6a08-497b-9d9b-382258d7c998/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "BraveRoundOkapiTheRinger-LWeb_iWWKHgUngx9",
       "creator_name": "虹空"
-    },
-    {
-      "id": "NaiveSuspiciousAlbatrossTBTacoRight-5JaGTvDxTaEknAEA",
-      "title": "こうなっちゃうから",
-      "game_name": "Escape from Tarkov",
-      "view_count": 3,
-      "created_at": "2026-01-04T16:46:12Z",
-      "duration": "0:31",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c0cef542-7104-43db-94a1-166db3a129df/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "NaiveSuspiciousAlbatrossTBTacoRight-5JaGTvDxTaEknAEA",
-      "creator_name": "お気楽品行方正おじさん"
     },
     {
       "id": "SingleSpotlessHareCeilingCat-VuzNE-igrI4FdjEl",
@@ -3917,17 +3895,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4e65aca4-949a-4b4e-9956-7209c3e55eeb/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "HungryEndearingTeaDansGame-XduoWHs0rc9gZE9G",
       "creator_name": "ebisun777"
-    },
-    {
-      "id": "SneakyLitigiousSpaghettiMVGame-_NQJIqNdlAHCxtyn",
-      "title": "ヨワスギルッ...！",
-      "game_name": "Escape from Tarkov",
-      "view_count": 2,
-      "created_at": "2026-01-04T17:18:30Z",
-      "duration": "1:00",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5324cb4a-b912-4df5-8e56-bdc353bdee62/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "SneakyLitigiousSpaghettiMVGame-_NQJIqNdlAHCxtyn",
-      "creator_name": "お気楽品行方正おじさん"
     },
     {
       "id": "FriendlyBlazingSharkPRChase-yFqkOgYy71pV0JeY",
@@ -4458,6 +4425,17 @@
       "creator_name": "ピーカラ"
     },
     {
+      "id": "HappySarcasticJuiceGingerPower-VwYWFQErW2b8v6o1",
+      "title": "さすが　にゅさん",
+      "game_name": "Escape from Tarkov",
+      "view_count": 5,
+      "created_at": "2026-01-04T19:03:26Z",
+      "duration": "0:32",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/bdbf503d-ee7f-42e3-9f8e-20358c483ece/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "HappySarcasticJuiceGingerPower-VwYWFQErW2b8v6o1",
+      "creator_name": "まのり"
+    },
+    {
       "id": "GiantAuspiciousSalsifyCoolCat-PHDa3IOdwXwmmzm9",
       "title": "沈黙からの美しき下剤のの連携",
       "game_name": "Escape from Tarkov",
@@ -4601,6 +4579,17 @@
       "creator_name": "にかわ侍"
     },
     {
+      "id": "NaiveSuspiciousAlbatrossTBTacoRight-5JaGTvDxTaEknAEA",
+      "title": "こうなっちゃうから",
+      "game_name": "Escape from Tarkov",
+      "view_count": 3,
+      "created_at": "2026-01-04T16:46:12Z",
+      "duration": "0:31",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c0cef542-7104-43db-94a1-166db3a129df/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "NaiveSuspiciousAlbatrossTBTacoRight-5JaGTvDxTaEknAEA",
+      "creator_name": "お気楽品行方正おじさん"
+    },
+    {
       "id": "TriumphantTrustworthyCrabsHotPokket-JSET1Ek3H2Ui7D8q",
       "title": "個人名出さないで",
       "game_name": "Japan Stigmatized Property",
@@ -4634,17 +4623,6 @@
       "creator_name": "p0nk0xx"
     },
     {
-      "id": "SmilingFairQueleaFailFish-nXCb11eXs5pWHELb",
-      "title": "視聴者に騙されて",
-      "game_name": "Escape from Tarkov",
-      "view_count": 3,
-      "created_at": "2025-12-15T10:26:04Z",
-      "duration": "1:00",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/09156410-436c-4f1f-b2fd-d25dc5432975/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "SmilingFairQueleaFailFish-nXCb11eXs5pWHELb",
-      "creator_name": "ebisun777"
-    },
-    {
       "id": "LivelyOutstandingHamsterBloodTrail-UrLrxRXQB2dZC9W9",
       "title": "2026 Happy new year.",
       "game_name": "Escape from Tarkov",
@@ -4656,6 +4634,17 @@
       "creator_name": "お気楽品行方正おじさん"
     },
     {
+      "id": "SmilingFairQueleaFailFish-nXCb11eXs5pWHELb",
+      "title": "視聴者に騙されて",
+      "game_name": "Escape from Tarkov",
+      "view_count": 3,
+      "created_at": "2025-12-15T10:26:04Z",
+      "duration": "1:00",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/09156410-436c-4f1f-b2fd-d25dc5432975/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "SmilingFairQueleaFailFish-nXCb11eXs5pWHELb",
+      "creator_name": "ebisun777"
+    },
+    {
       "id": "TameAnnoyingCheeseTBTacoRight-4rVDUqgHzEWuTw4X",
       "title": "断捨離",
       "game_name": "Escape from Tarkov",
@@ -4665,6 +4654,17 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/83836d1e-8e78-4065-98fa-ef48cde8d8ff/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "TameAnnoyingCheeseTBTacoRight-4rVDUqgHzEWuTw4X",
       "creator_name": "amatsuki_ama"
+    },
+    {
+      "id": "OptimisticFrigidLeopardWOOP-6nUuD4p-TUDJ7jHm",
+      "title": "きゅん♡",
+      "game_name": "Japan Stigmatized Property",
+      "view_count": 3,
+      "created_at": "2025-12-22T15:23:03Z",
+      "duration": "0:13",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b21a80cb-1198-4552-acea-27aa547d0ac0/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "OptimisticFrigidLeopardWOOP-6nUuD4p-TUDJ7jHm",
+      "creator_name": "たっ"
     },
     {
       "id": "EsteemedSingleWoodcockPMSTwin-W-s0j7t1XqiCIome",
@@ -4698,17 +4698,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/05719981-e033-40c6-b8fe-b4a9957bbf3f/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "MistyDarlingSoymilkDansGame-tiBagbmS5LBS1r9Y",
       "creator_name": "amatsuki_ama"
-    },
-    {
-      "id": "OptimisticFrigidLeopardWOOP-6nUuD4p-TUDJ7jHm",
-      "title": "きゅん♡",
-      "game_name": "Japan Stigmatized Property",
-      "view_count": 3,
-      "created_at": "2025-12-22T15:23:03Z",
-      "duration": "0:13",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b21a80cb-1198-4552-acea-27aa547d0ac0/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "OptimisticFrigidLeopardWOOP-6nUuD4p-TUDJ7jHm",
-      "creator_name": "たっ"
     },
     {
       "id": "FurryCrackyWatercressAMPEnergy-gZDREiJ1CeZhZsuv",
@@ -4821,17 +4810,6 @@
       "creator_name": "ほぇたん"
     },
     {
-      "id": "DarkEncouragingSnailRedCoat-tOZXgtnlSX-VWU5z",
-      "title": "言質",
-      "game_name": "Escape from Tarkov",
-      "view_count": 2,
-      "created_at": "2025-12-29T20:19:58Z",
-      "duration": "0:15",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e0760080-1190-4faf-981f-6d5375b22f55/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "DarkEncouragingSnailRedCoat-tOZXgtnlSX-VWU5z",
-      "creator_name": "なこそん"
-    },
-    {
       "id": "SteamyBombasticCattleArsonNoSexy-OIhbhO4VDo8HLrQx",
       "title": "みんなでやっちまえ",
       "game_name": "Escape from Tarkov",
@@ -4841,6 +4819,17 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d49cf8ff-7f76-45ce-b152-1c076363ad08/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "SteamyBombasticCattleArsonNoSexy-OIhbhO4VDo8HLrQx",
       "creator_name": "ebisun777"
+    },
+    {
+      "id": "DarkEncouragingSnailRedCoat-tOZXgtnlSX-VWU5z",
+      "title": "言質",
+      "game_name": "Escape from Tarkov",
+      "view_count": 2,
+      "created_at": "2025-12-29T20:19:58Z",
+      "duration": "0:15",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e0760080-1190-4faf-981f-6d5375b22f55/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "DarkEncouragingSnailRedCoat-tOZXgtnlSX-VWU5z",
+      "creator_name": "なこそん"
     },
     {
       "id": "VictoriousPatientToothCorgiDerp-BVlP26HTbyr73v5M",
@@ -4874,6 +4863,17 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e375d793-24d1-4c1d-8e39-084cc13e3540/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "SpikyCleanBottleRitzMitz-Tp3AiMOg_ps2p9Um",
       "creator_name": "ebisun777"
+    },
+    {
+      "id": "SneakyLitigiousSpaghettiMVGame-_NQJIqNdlAHCxtyn",
+      "title": "ヨワスギルッ...！",
+      "game_name": "Escape from Tarkov",
+      "view_count": 2,
+      "created_at": "2026-01-04T17:18:30Z",
+      "duration": "1:00",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5324cb4a-b912-4df5-8e56-bdc353bdee62/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "SneakyLitigiousSpaghettiMVGame-_NQJIqNdlAHCxtyn",
+      "creator_name": "お気楽品行方正おじさん"
     },
     {
       "id": "ZanyAbstemiousRingUncleNox-BSRk1em87TWlkoXu",
@@ -4940,6 +4940,28 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/41449afc-3926-4aa8-8d80-3e7db8c78867/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "TenderPoisedPresidentFreakinStinkin-o0VwLbgkaKQiWbke",
       "creator_name": "ピーカラ"
+    },
+    {
+      "id": "DarkOilyCasetteCmonBruh-mtBoJQs4UZRKpAjc",
+      "title": "SoTでワイルズを叫ぶ",
+      "game_name": "Escape from Tarkov",
+      "view_count": 2,
+      "created_at": "2026-01-01T13:11:20Z",
+      "duration": "0:40",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d74bcdda-736f-4f52-bb30-5e3f158d52d1/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "DarkOilyCasetteCmonBruh-mtBoJQs4UZRKpAjc",
+      "creator_name": "お気楽品行方正おじさん"
+    },
+    {
+      "id": "AnnoyingAmazonianPlumberSoBayed-APfxkUPOknLEy83r",
+      "title": "10秒間真顔コラボ",
+      "game_name": "Escape from Tarkov",
+      "view_count": 1,
+      "created_at": "2025-12-28T07:45:49Z",
+      "duration": "1:00",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/6073b708-5db6-4f52-87c5-436ec6e97db0/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "AnnoyingAmazonianPlumberSoBayed-APfxkUPOknLEy83r",
+      "creator_name": "ebisun777"
     },
     {
       "id": "AggressiveHonorablePoxFUNgineer-csMdHPRyjPGUQchg",
@@ -9749,17 +9771,6 @@
       "creator_name": "ebisun777"
     },
     {
-      "id": "IntelligentVainOkapiKeyboardCat-MRv_IUFSwmhxwVB6",
-      "title": "SU真顔",
-      "game_name": "Just Chatting",
-      "view_count": 9,
-      "created_at": "2024-06-03T17:09:18Z",
-      "duration": "0:36",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/464fe32d-4a32-4464-a605-88661db346d0/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "IntelligentVainOkapiKeyboardCat-MRv_IUFSwmhxwVB6",
-      "creator_name": "のばしゃ"
-    },
-    {
       "id": "ObliviousAthleticAdminSSSsss-hdbegoXS_B-03iSe",
       "title": "ピンポイントすぎ！",
       "game_name": "Escape from Tarkov",
@@ -9769,6 +9780,17 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b552cc48-4cbc-4c03-8561-aae3ccae7843/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "ObliviousAthleticAdminSSSsss-hdbegoXS_B-03iSe",
       "creator_name": "ebisun777"
+    },
+    {
+      "id": "IntelligentVainOkapiKeyboardCat-MRv_IUFSwmhxwVB6",
+      "title": "SU真顔",
+      "game_name": "Just Chatting",
+      "view_count": 9,
+      "created_at": "2024-06-03T17:09:18Z",
+      "duration": "0:36",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/464fe32d-4a32-4464-a605-88661db346d0/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "IntelligentVainOkapiKeyboardCat-MRv_IUFSwmhxwVB6",
+      "creator_name": "のばしゃ"
     },
     {
       "id": "ClumsyWealthyBaconDxCat-nSUNyUOemmkPMB_v",
@@ -10079,17 +10101,6 @@
       "creator_name": "ebisun777"
     },
     {
-      "id": "LovelyMiniatureCoyotePupper-G557FRqpK0-5dHF_",
-      "title": "ゴリゴリさん・・・",
-      "game_name": "Escape from Tarkov",
-      "view_count": 5,
-      "created_at": "2024-04-28T18:34:27Z",
-      "duration": "0:09",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e3111fd0-e267-4440-b2a3-cce16a0bb0a5/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "LovelyMiniatureCoyotePupper-G557FRqpK0-5dHF_",
-      "creator_name": "りこぴち"
-    },
-    {
       "id": "OnerousTrustworthyBearHassaanChop-iZxgCRfms76Mp6Iq",
       "title": "決意のkappa耐久",
       "game_name": "Escape from Tarkov",
@@ -10099,6 +10110,17 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/fb06e7dd-2d3b-444e-99bc-e565efc7d20e/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "OnerousTrustworthyBearHassaanChop-iZxgCRfms76Mp6Iq",
       "creator_name": "アロエ3"
+    },
+    {
+      "id": "LovelyMiniatureCoyotePupper-G557FRqpK0-5dHF_",
+      "title": "ゴリゴリさん・・・",
+      "game_name": "Escape from Tarkov",
+      "view_count": 5,
+      "created_at": "2024-04-28T18:34:27Z",
+      "duration": "0:09",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e3111fd0-e267-4440-b2a3-cce16a0bb0a5/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "LovelyMiniatureCoyotePupper-G557FRqpK0-5dHF_",
+      "creator_name": "りこぴち"
     },
     {
       "id": "AttractiveFantasticVultureKAPOW-LEEDmyh1p3D5mhSw",
@@ -10453,17 +10475,6 @@
       "creator_name": "ebisun777"
     },
     {
-      "id": "AliveWanderingBaguetteNotLikeThis-v_CnsRGSs_EWXOIP",
-      "title": "今すぐお電話を！",
-      "game_name": "Escape from Tarkov",
-      "view_count": 1,
-      "created_at": "2024-05-05T18:12:27Z",
-      "duration": "0:39",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2c6f7942-5eb8-4e74-9d4e-33f475cf9b9a/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "AliveWanderingBaguetteNotLikeThis-v_CnsRGSs_EWXOIP",
-      "creator_name": "ebisun777"
-    },
-    {
       "id": "ImportantJazzyDolphinSwiftRage-HF5Toql7KW38m64R",
       "title": "このサイコスナイパーさえ突破できれば活路が見出せる！！",
       "game_name": "Escape from Tarkov",
@@ -10473,6 +10484,17 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0ca1c626-d0f1-4301-865d-39a5ed3b16db/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "ImportantJazzyDolphinSwiftRage-HF5Toql7KW38m64R",
       "creator_name": "real_takekintv"
+    },
+    {
+      "id": "AliveWanderingBaguetteNotLikeThis-v_CnsRGSs_EWXOIP",
+      "title": "今すぐお電話を！",
+      "game_name": "Escape from Tarkov",
+      "view_count": 1,
+      "created_at": "2024-05-05T18:12:27Z",
+      "duration": "0:39",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2c6f7942-5eb8-4e74-9d4e-33f475cf9b9a/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "AliveWanderingBaguetteNotLikeThis-v_CnsRGSs_EWXOIP",
+      "creator_name": "ebisun777"
     },
     {
       "id": "AgreeableArtsyLEDTebowing-4cTWeMYydulZi0Et",
@@ -12037,17 +12059,6 @@
       "creator_name": "ピーカラ"
     },
     {
-      "id": "HyperCourteousDragonfruitOhMyDog-w9wCCviNk95ezMm1",
-      "title": "無かったことにしてるにゅーさん",
-      "game_name": "Apex Legends",
-      "view_count": 13,
-      "created_at": "2023-12-10T20:09:34Z",
-      "duration": "0:12",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d2ec2c7d-389a-4cd3-af04-0ad18a63c75b/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "HyperCourteousDragonfruitOhMyDog-w9wCCviNk95ezMm1",
-      "creator_name": "虹空"
-    },
-    {
       "id": "ElegantBumblingYakPogChamp-MBvAj26ho5PZkm9b",
       "title": "耐久(33時間)成功の勝利の舞",
       "game_name": "Apex Legends",
@@ -12057,6 +12068,17 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/3e4dcf5d-511b-48c2-a888-dba6ae202c60/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "ElegantBumblingYakPogChamp-MBvAj26ho5PZkm9b",
       "creator_name": "ごとてん"
+    },
+    {
+      "id": "HyperCourteousDragonfruitOhMyDog-w9wCCviNk95ezMm1",
+      "title": "無かったことにしてるにゅーさん",
+      "game_name": "Apex Legends",
+      "view_count": 13,
+      "created_at": "2023-12-10T20:09:34Z",
+      "duration": "0:12",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d2ec2c7d-389a-4cd3-af04-0ad18a63c75b/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "HyperCourteousDragonfruitOhMyDog-w9wCCviNk95ezMm1",
+      "creator_name": "虹空"
     },
     {
       "id": "CleverSplendidPlumageSpicyBoy-uvD8ZFRu-zvtylrY",
@@ -15491,17 +15513,6 @@
       "creator_name": "お気楽品行方正おじさん"
     },
     {
-      "id": "GrossEndearingGoblinFailFish-g70jGlguuwKxFtAz",
-      "title": "噛みペチっ噛みぺちっ　すんっ！　17レべ相応のエイム見せてやります下さい。",
-      "game_name": "Escape from Tarkov",
-      "view_count": 16,
-      "created_at": "2023-01-21T06:51:50Z",
-      "duration": "0:10",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b6acf8d8-a477-4d3a-9aa1-68204eb9f9e0/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "GrossEndearingGoblinFailFish-g70jGlguuwKxFtAz",
-      "creator_name": "inja666"
-    },
-    {
       "id": "ExpensiveAltruisticKimchiYouDontSay-mskROOMas3xNr6Am",
       "title": "心配してるみたいです、一応。",
       "game_name": "Escape from Tarkov",
@@ -16107,6 +16118,17 @@
       "creator_name": "astrogate_0"
     },
     {
+      "id": "GrossEndearingGoblinFailFish-g70jGlguuwKxFtAz",
+      "title": "噛みペチっ噛みぺちっ　すんっ！　17レべ相応のエイム見せてやります下さい。",
+      "game_name": "Escape from Tarkov",
+      "view_count": 16,
+      "created_at": "2023-01-21T06:51:50Z",
+      "duration": "0:10",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b6acf8d8-a477-4d3a-9aa1-68204eb9f9e0/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "GrossEndearingGoblinFailFish-g70jGlguuwKxFtAz",
+      "creator_name": "inja666"
+    },
+    {
       "id": "HorribleConfidentDolphinANELE-_CcDGsnh5QmtYGIb",
       "title": "高貫通力",
       "game_name": "The Bathhouse | 地獄銭湯",
@@ -16206,6 +16228,17 @@
       "creator_name": "yuyuyunomi"
     },
     {
+      "id": "HeartlessEmpathicHamUnSane-2l7O8QbgNTZBv_I_",
+      "title": "くちもとが特に似ている",
+      "game_name": "Just Chatting",
+      "view_count": 9,
+      "created_at": "2023-01-10T05:35:38Z",
+      "duration": "0:19",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9201e66b-67e1-4308-8b81-11902dc72931/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "HeartlessEmpathicHamUnSane-2l7O8QbgNTZBv_I_",
+      "creator_name": "お気楽品行方正おじさん"
+    },
+    {
       "id": "CrispyAntsyLaptopAMPEnergy-2Vsu4BBeYfd0DE0l",
       "title": "ごんぞうさんへ送るクリップ　お誕生日おめでとうござます！！",
       "game_name": "Just Chatting",
@@ -16226,17 +16259,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8f15e33f-6f5f-4423-ba64-50258bb21b8e/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "PowerfulSquareWeaselUncleNox-KSbDBQS1FjMOyWS3",
       "creator_name": "yuyuyunomi"
-    },
-    {
-      "id": "HeartlessEmpathicHamUnSane-2l7O8QbgNTZBv_I_",
-      "title": "くちもとが特に似ている",
-      "game_name": "Just Chatting",
-      "view_count": 9,
-      "created_at": "2023-01-10T05:35:38Z",
-      "duration": "0:19",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9201e66b-67e1-4308-8b81-11902dc72931/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "HeartlessEmpathicHamUnSane-2l7O8QbgNTZBv_I_",
-      "creator_name": "お気楽品行方正おじさん"
     },
     {
       "id": "ClumsyAnnoyingKangarooPeteZarollTie-ZTZJEEfVHAcTOMzr",
@@ -16613,17 +16635,6 @@
       "creator_name": "黄金律ケイド"
     },
     {
-      "id": "PleasantTangentialPancakeJonCarnage-ggOs2_ASxeMZ3IfM",
-      "title": "心が疲れたら俺を見ろ。癒してやる。",
-      "game_name": "Apex Legends",
-      "view_count": 34,
-      "created_at": "2022-11-21T16:07:57Z",
-      "duration": "0:10",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4f80f0e4-ecaa-4cc0-9a2e-5187a6a2b7f8/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "PleasantTangentialPancakeJonCarnage-ggOs2_ASxeMZ3IfM",
-      "creator_name": "虹空"
-    },
-    {
       "id": "AmorphousScaryMangetoutCharlieBitMe-dB5sOeXgyiTvmXxp",
       "title": "銃は飾りじゃないんだぜ",
       "game_name": "Apex Legends",
@@ -16932,17 +16943,6 @@
       "creator_name": "viorarara"
     },
     {
-      "id": "MildRacyFlyDAESuppy-hHMu0fYFFJFHi_cd",
-      "title": "#7プラチナに上がるまでやめれませんやってみるか",
-      "game_name": "Apex Legends",
-      "view_count": 5,
-      "created_at": "2022-11-21T17:35:48Z",
-      "duration": "0:26",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/15fb20ab-f477-4288-b0aa-c5a195e25110/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "MildRacyFlyDAESuppy-hHMu0fYFFJFHi_cd",
-      "creator_name": "まさ_おじ"
-    },
-    {
       "id": "NurturingShinyStinkbugFunRun-5yHwA_hLxm3fI4xM",
       "title": "決死のTTGOLD奪取ミッション。",
       "game_name": "Escape from Tarkov",
@@ -16952,17 +16952,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/47586ee3-fdc0-42eb-aa10-92fb792c19af/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "NurturingShinyStinkbugFunRun-5yHwA_hLxm3fI4xM",
       "creator_name": "rustn38"
-    },
-    {
-      "id": "SpicySlipperyToothStoneLightning-racWWDo0KlbeLoDR",
-      "title": "#7プラチナに上がるまでやめれませんやってみるか",
-      "game_name": "Apex Legends",
-      "view_count": 3,
-      "created_at": "2022-11-21T17:35:11Z",
-      "duration": "0:26",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/909150a7-53f3-4c51-9c4c-58fd0acd431a/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "SpicySlipperyToothStoneLightning-racWWDo0KlbeLoDR",
-      "creator_name": "まさ_おじ"
     },
     {
       "id": "SneakyShyChoughPRChase-nEsa8c9ULYglYOT7",
@@ -17018,6 +17007,17 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/abf23b11-530b-4b7a-a102-5d34c7697f86/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "TacitGorgeousOrangeFunRun-4yaxdMSCodtHUX2m",
       "creator_name": "yuyuyunomi"
+    },
+    {
+      "id": "PleasantTangentialPancakeJonCarnage-ggOs2_ASxeMZ3IfM",
+      "title": "心が疲れたら俺を見ろ。癒してやる。",
+      "game_name": "Apex Legends",
+      "view_count": 34,
+      "created_at": "2022-11-21T16:07:57Z",
+      "duration": "0:10",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4f80f0e4-ecaa-4cc0-9a2e-5187a6a2b7f8/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "PleasantTangentialPancakeJonCarnage-ggOs2_ASxeMZ3IfM",
+      "creator_name": "虹空"
     },
     {
       "id": "DependablePolitePidgeonKeyboardCat-JfrT-ka_J9VSSCfs",
@@ -17469,6 +17469,28 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/dc9db423-d6bf-40ea-bc62-6af41bde5e90/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "SpookyPlacidVampireFUNgineer-5-mYCbpoZ4K6ks-V",
       "creator_name": "あなん"
+    },
+    {
+      "id": "MildRacyFlyDAESuppy-hHMu0fYFFJFHi_cd",
+      "title": "#7プラチナに上がるまでやめれませんやってみるか",
+      "game_name": "Apex Legends",
+      "view_count": 5,
+      "created_at": "2022-11-21T17:35:48Z",
+      "duration": "0:26",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/15fb20ab-f477-4288-b0aa-c5a195e25110/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "MildRacyFlyDAESuppy-hHMu0fYFFJFHi_cd",
+      "creator_name": "まさ_おじ"
+    },
+    {
+      "id": "SpicySlipperyToothStoneLightning-racWWDo0KlbeLoDR",
+      "title": "#7プラチナに上がるまでやめれませんやってみるか",
+      "game_name": "Apex Legends",
+      "view_count": 3,
+      "created_at": "2022-11-21T17:35:11Z",
+      "duration": "0:26",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/909150a7-53f3-4c51-9c4c-58fd0acd431a/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "SpicySlipperyToothStoneLightning-racWWDo0KlbeLoDR",
+      "creator_name": "まさ_おじ"
     },
     {
       "id": "BlazingColdbloodedLeopardKappa-PT3bwX2t_rAeN4PP",
@@ -18340,17 +18362,6 @@
       "creator_name": "rustn38"
     },
     {
-      "id": "ScaryShyBibimbapDogFace-U9k0zOQa21ByJav2",
-      "title": "本日の台パン　    2022/7/25",
-      "game_name": "Resident Evil 3: Nemesis",
-      "view_count": 11,
-      "created_at": "2022-07-24T17:12:13Z",
-      "duration": "0:12",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7cda86d4-ad8d-41e2-9273-fb6f9d59ffaa/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "ScaryShyBibimbapDogFace-U9k0zOQa21ByJav2",
-      "creator_name": "inja666"
-    },
-    {
       "id": "ConfidentTrappedBadgerArgieB8-UVn5pyBip14IvTti",
       "title": "ドヤ顔からのLANケーブル",
       "game_name": "Resident Evil 2",
@@ -18560,17 +18571,6 @@
       "creator_name": "rustn38second"
     },
     {
-      "id": "DeliciousAmusedWolfAMPEnergy-yHjrWnMpGd36rRwA",
-      "title": "さあ、終わらせよう。終わって元気あったらタルコフ？",
-      "game_name": "Resident Evil 3: Nemesis",
-      "view_count": 5,
-      "created_at": "2022-07-24T17:13:02Z",
-      "duration": "0:29",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d2ddf793-c7c2-4ef2-b62b-c75ced0103d7/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "DeliciousAmusedWolfAMPEnergy-yHjrWnMpGd36rRwA",
-      "creator_name": "suneiru253"
-    },
-    {
       "id": "TrappedTransparentOxDancingBaby-nmIKBcrASNBctEXJ",
       "title": "アツぅぅう　アツ芸　【提供】危ないサイト様より、プレミアム牛タン頂きます！！",
       "game_name": "Food & Drink",
@@ -18602,17 +18602,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ed63cb64-d23c-477d-b156-16fd8306bf7b/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "FreezingBenevolentLocustWutFace-QpSKuhmhgcrL-SYm",
       "creator_name": "代表取締役西原"
-    },
-    {
-      "id": "SlickAmusedMushroomChocolateRain-9QyDsr3uYl3w9HUh",
-      "title": "さあ、終わらせよう。終わって元気あったらタルコフ？",
-      "game_name": "Resident Evil 3: Nemesis",
-      "view_count": 5,
-      "created_at": "2022-07-24T17:28:07Z",
-      "duration": "0:29",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ab3db2e6-05f2-44ae-9209-e76c5f90fe41/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "SlickAmusedMushroomChocolateRain-9QyDsr3uYl3w9HUh",
-      "creator_name": "suneiru253"
     },
     {
       "id": "SuccessfulTameBaboonPlanking-AES5xb61dsodl9t8",
@@ -18791,6 +18780,17 @@
       "creator_name": "虹空"
     },
     {
+      "id": "ScaryShyBibimbapDogFace-U9k0zOQa21ByJav2",
+      "title": "本日の台パン　    2022/7/25",
+      "game_name": "Resident Evil 3: Nemesis",
+      "view_count": 11,
+      "created_at": "2022-07-24T17:12:13Z",
+      "duration": "0:12",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7cda86d4-ad8d-41e2-9273-fb6f9d59ffaa/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "ScaryShyBibimbapDogFace-U9k0zOQa21ByJav2",
+      "creator_name": "inja666"
+    },
+    {
       "id": "SassyAgreeableCoffeeCeilingCat-KKo9pPOlO0H_2ArB",
       "title": "賭けスタートからの即死",
       "game_name": "Escape from Tarkov",
@@ -18923,6 +18923,17 @@
       "creator_name": "れなあああ"
     },
     {
+      "id": "DeliciousAmusedWolfAMPEnergy-yHjrWnMpGd36rRwA",
+      "title": "さあ、終わらせよう。終わって元気あったらタルコフ？",
+      "game_name": "Resident Evil 3: Nemesis",
+      "view_count": 5,
+      "created_at": "2022-07-24T17:13:02Z",
+      "duration": "0:29",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d2ddf793-c7c2-4ef2-b62b-c75ced0103d7/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "DeliciousAmusedWolfAMPEnergy-yHjrWnMpGd36rRwA",
+      "creator_name": "suneiru253"
+    },
+    {
       "id": "SuperMiniatureHawkWoofer-1ui4b_dn7_zUb-Q8",
       "title": "グレポンの恨み！！🧟‍♂️🧟‍♂️さあ、終わらせよう。終わって元気あったらタルコフ？",
       "game_name": "Resident Evil 3: Nemesis",
@@ -18943,6 +18954,17 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7b0fac32-884c-45ad-8419-8383373104f0/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "SquareHedonisticPterodactylPicoMause-D1PVIrFZHVS3eAGi",
       "creator_name": "危ないサイトにはいくな"
+    },
+    {
+      "id": "SlickAmusedMushroomChocolateRain-9QyDsr3uYl3w9HUh",
+      "title": "さあ、終わらせよう。終わって元気あったらタルコフ？",
+      "game_name": "Resident Evil 3: Nemesis",
+      "view_count": 5,
+      "created_at": "2022-07-24T17:28:07Z",
+      "duration": "0:29",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ab3db2e6-05f2-44ae-9209-e76c5f90fe41/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "SlickAmusedMushroomChocolateRain-9QyDsr3uYl3w9HUh",
+      "creator_name": "suneiru253"
     },
     {
       "id": "EnjoyableCrazyPlumberKappaWealth-6jVhNd4eu1O_ianY",
@@ -19088,17 +19110,6 @@
       "creator_name": "まさ_おじ"
     },
     {
-      "id": "ColdbloodedCarelessPangolinEagleEye-u1qNt921_rav-498",
-      "title": "死体撃ちしてご満悦なにゅーさん",
-      "game_name": "VALORANT",
-      "view_count": 38,
-      "created_at": "2022-05-25T18:48:39Z",
-      "duration": "0:12",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5f6f909c-8940-44a4-9a9b-b1ec9251446a/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "ColdbloodedCarelessPangolinEagleEye-u1qNt921_rav-498",
-      "creator_name": "高橋健太郎"
-    },
-    {
       "id": "AverageHeadstrongSmoothieArsonNoSexy-oO16xsYzNY-4CeK8",
       "title": "産まれた",
       "game_name": "Escape from Tarkov",
@@ -19242,17 +19253,6 @@
       "creator_name": "高橋健太郎"
     },
     {
-      "id": "ObedientUnsightlyBarracudaLitty-fpNShZGVxeNhu35J",
-      "title": "にゅーさん",
-      "game_name": "VALORANT",
-      "view_count": 12,
-      "created_at": "2022-05-25T19:17:32Z",
-      "duration": "0:06",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/f1fa918f-7b50-46b1-b6d7-9988d44e84c1/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "ObedientUnsightlyBarracudaLitty-fpNShZGVxeNhu35J",
-      "creator_name": "高橋健太郎"
-    },
-    {
       "id": "HungrySoftDurianPanicVis-f5e8SC7XLIdQEM9H",
       "title": "モノマネ",
       "game_name": "Apex Legends",
@@ -19262,17 +19262,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/6c2c9b01-7677-40bc-96f5-b64ea5ca703e/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "HungrySoftDurianPanicVis-f5e8SC7XLIdQEM9H",
       "creator_name": "虹空"
-    },
-    {
-      "id": "BlindingShyCourgettePrimeMe-rbasjGH0LA13YL-P",
-      "title": "これは炎上ですね",
-      "game_name": "VALORANT",
-      "view_count": 10,
-      "created_at": "2022-05-25T18:59:29Z",
-      "duration": "0:11",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9510a206-5953-45c6-98fc-819c7737e893/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "BlindingShyCourgettePrimeMe-rbasjGH0LA13YL-P",
-      "creator_name": "welmoko"
     },
     {
       "id": "DepressedAmorphousBoarDoggo-QajX3wBvkdBZqilL",
@@ -19341,28 +19330,6 @@
       "creator_name": "yuyuyunomi"
     },
     {
-      "id": "FurtiveTenuousLorisSSSsss-ZqTTJO2CcV2sClqW",
-      "title": "嫁殺し",
-      "game_name": "VALORANT",
-      "view_count": 7,
-      "created_at": "2022-05-25T19:02:14Z",
-      "duration": "0:29",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9f7786e8-080a-4308-ba2c-78bc166ec323/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "FurtiveTenuousLorisSSSsss-ZqTTJO2CcV2sClqW",
-      "creator_name": "まさ_おじ"
-    },
-    {
-      "id": "AltruisticBeautifulFlyFunRun-wNlCNtVUqp2P42oP",
-      "title": "ぬーからはじまるリズムに合わせて♪",
-      "game_name": "VALORANT",
-      "view_count": 7,
-      "created_at": "2022-05-25T16:45:19Z",
-      "duration": "0:13",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/6b0d6e2f-d924-401f-8616-7e06b90b6169/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "AltruisticBeautifulFlyFunRun-wNlCNtVUqp2P42oP",
-      "creator_name": "yuyuyunomi"
-    },
-    {
       "id": "SmoothMildMooseMikeHogu-i2Qun6-8KQPXan99",
       "title": "祝砲フライング",
       "game_name": "PUBG: BATTLEGROUNDS",
@@ -19427,17 +19394,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9fde58f9-478b-414d-9d4b-4f8ac366b9d8/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "ThankfulEnjoyableMouseStrawBeary-b4VM6MHISWFHf1tv",
       "creator_name": "虹空"
-    },
-    {
-      "id": "CrackyVenomousCasetteWholeWheat-DI6RdCAicauICRJm",
-      "title": "#2 初めてのヴァロランティカスタム。",
-      "game_name": "VALORANT",
-      "view_count": 6,
-      "created_at": "2022-05-25T19:12:07Z",
-      "duration": "0:33",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/126f0805-d585-4db5-9586-c14a3bf59db4/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "CrackyVenomousCasetteWholeWheat-DI6RdCAicauICRJm",
-      "creator_name": "viorarara"
     },
     {
       "id": "NurturingIcyClamFutureMan-92Gr2wHMXnzYOCAO",
@@ -19616,17 +19572,6 @@
       "creator_name": "inja666"
     },
     {
-      "id": "UnusualTransparentBoarTakeNRG-r5FUoC07pZasBJ84",
-      "title": "#2 初めてのヴァロランティカスタム。",
-      "game_name": "VALORANT",
-      "view_count": 2,
-      "created_at": "2022-05-25T16:57:48Z",
-      "duration": "0:33",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/11c3e824-c51e-48e2-acf5-53bb1113a53d/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "UnusualTransparentBoarTakeNRG-r5FUoC07pZasBJ84",
-      "creator_name": "inja666"
-    },
-    {
       "id": "SavageExpensiveAlmondPJSalt-UUABli9Js54X2K7I",
       "title": "証拠クリップ‼︎！　　生還率をあげる特訓！ タイミングあえば金策王に参加しまっする！",
       "game_name": "Just Chatting",
@@ -19669,6 +19614,17 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0b18f1d2-bc82-4a69-826f-81691e4505af/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "MildSuspiciousMarjoramGrammarKing-bE2jbZn6tVevMFXc",
       "creator_name": "yuyuyunomi"
+    },
+    {
+      "id": "ColdbloodedCarelessPangolinEagleEye-u1qNt921_rav-498",
+      "title": "死体撃ちしてご満悦なにゅーさん",
+      "game_name": "VALORANT",
+      "view_count": 38,
+      "created_at": "2022-05-25T18:48:39Z",
+      "duration": "0:12",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5f6f909c-8940-44a4-9a9b-b1ec9251446a/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "ColdbloodedCarelessPangolinEagleEye-u1qNt921_rav-498",
+      "creator_name": "高橋健太郎"
     },
     {
       "id": "FrozenSolidAlligatorKeepo-k2luL4vf7hlYSAjO",
@@ -19814,6 +19770,17 @@
       "creator_name": "psybiman"
     },
     {
+      "id": "ObedientUnsightlyBarracudaLitty-fpNShZGVxeNhu35J",
+      "title": "にゅーさん",
+      "game_name": "VALORANT",
+      "view_count": 12,
+      "created_at": "2022-05-25T19:17:32Z",
+      "duration": "0:06",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/f1fa918f-7b50-46b1-b6d7-9988d44e84c1/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "ObedientUnsightlyBarracudaLitty-fpNShZGVxeNhu35J",
+      "creator_name": "高橋健太郎"
+    },
+    {
       "id": "RealThoughtfulCroquettePrimeMe-mYR0eFLHUoG-N4KK",
       "title": "シャワーじゃないほう！",
       "game_name": "VALORANT",
@@ -19823,6 +19790,17 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/bb743f39-ca10-4d4d-bc0d-b245a870a4f0/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "RealThoughtfulCroquettePrimeMe-mYR0eFLHUoG-N4KK",
       "creator_name": "yuyuyunomi"
+    },
+    {
+      "id": "BlindingShyCourgettePrimeMe-rbasjGH0LA13YL-P",
+      "title": "これは炎上ですね",
+      "game_name": "VALORANT",
+      "view_count": 10,
+      "created_at": "2022-05-25T18:59:29Z",
+      "duration": "0:11",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9510a206-5953-45c6-98fc-819c7737e893/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "BlindingShyCourgettePrimeMe-rbasjGH0LA13YL-P",
+      "creator_name": "welmoko"
     },
     {
       "id": "SpeedyFrigidRabbitRickroll-yLUDVB6l9hnv6VWq",
@@ -19880,6 +19858,28 @@
       "creator_name": "虹空"
     },
     {
+      "id": "FurtiveTenuousLorisSSSsss-ZqTTJO2CcV2sClqW",
+      "title": "嫁殺し",
+      "game_name": "VALORANT",
+      "view_count": 7,
+      "created_at": "2022-05-25T19:02:14Z",
+      "duration": "0:29",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9f7786e8-080a-4308-ba2c-78bc166ec323/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "FurtiveTenuousLorisSSSsss-ZqTTJO2CcV2sClqW",
+      "creator_name": "まさ_おじ"
+    },
+    {
+      "id": "AltruisticBeautifulFlyFunRun-wNlCNtVUqp2P42oP",
+      "title": "ぬーからはじまるリズムに合わせて♪",
+      "game_name": "VALORANT",
+      "view_count": 7,
+      "created_at": "2022-05-25T16:45:19Z",
+      "duration": "0:13",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/6b0d6e2f-d924-401f-8616-7e06b90b6169/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "AltruisticBeautifulFlyFunRun-wNlCNtVUqp2P42oP",
+      "creator_name": "yuyuyunomi"
+    },
+    {
       "id": "BoxyNaiveFungusPastaThat-O5Arcu9nga-b2DOZ",
       "title": "マイクに吸い付くにゅう",
       "game_name": "Music",
@@ -19911,6 +19911,17 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7084531b-7031-4b29-a5d8-aff72182b62c/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "ShakingAntsySoybeanDBstyle-G2wRtUovr1Yz7vlR",
       "creator_name": "黒七"
+    },
+    {
+      "id": "CrackyVenomousCasetteWholeWheat-DI6RdCAicauICRJm",
+      "title": "#2 初めてのヴァロランティカスタム。",
+      "game_name": "VALORANT",
+      "view_count": 6,
+      "created_at": "2022-05-25T19:12:07Z",
+      "duration": "0:33",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/126f0805-d585-4db5-9586-c14a3bf59db4/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "CrackyVenomousCasetteWholeWheat-DI6RdCAicauICRJm",
+      "creator_name": "viorarara"
     },
     {
       "id": "CaringBashfulTildeKreygasm-6kxt-iDtEc4Yz5Ko",
@@ -20043,6 +20054,17 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ee3296cd-172d-43a9-a973-0fa773fd566b/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "VivaciousEagerLyrebirdBudStar-1ie1yHmjJuN2AKJh",
       "creator_name": "ゆぅぅぅ"
+    },
+    {
+      "id": "UnusualTransparentBoarTakeNRG-r5FUoC07pZasBJ84",
+      "title": "#2 初めてのヴァロランティカスタム。",
+      "game_name": "VALORANT",
+      "view_count": 2,
+      "created_at": "2022-05-25T16:57:48Z",
+      "duration": "0:33",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/11c3e824-c51e-48e2-acf5-53bb1113a53d/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "UnusualTransparentBoarTakeNRG-r5FUoC07pZasBJ84",
+      "creator_name": "inja666"
     },
     {
       "id": "SassyGlamorousElkKappaRoss-iwqcB35lJMTRtfFA",
@@ -20584,17 +20606,6 @@
       "creator_name": "虹空"
     },
     {
-      "id": "HotBoxyToadSMOrc-GX0YIeRQHUL5GmTo",
-      "title": "画面切り替わり死",
-      "game_name": "ELDEN RING",
-      "view_count": 17,
-      "created_at": "2022-02-25T05:24:13Z",
-      "duration": "0:14",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/1db5bb7e-bf87-4558-a61e-0417082dbe11/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "HotBoxyToadSMOrc-GX0YIeRQHUL5GmTo",
-      "creator_name": "虹空"
-    },
-    {
       "id": "PeppyJoyousRabbitNononoCat-yVpkOhP0Mm4nHZg1",
       "title": "どんな気持ち？",
       "game_name": "ELDEN RING",
@@ -20639,17 +20650,6 @@
       "creator_name": "虹空"
     },
     {
-      "id": "CallousInnocentHedgehogKAPOW-xhEVKz9v_V_9Quau",
-      "title": "諦める猫",
-      "game_name": "ELDEN RING",
-      "view_count": 11,
-      "created_at": "2022-02-25T04:35:19Z",
-      "duration": "0:14",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/af8f59af-264d-471c-ab06-70bf8acf1211/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "CallousInnocentHedgehogKAPOW-xhEVKz9v_V_9Quau",
-      "creator_name": "虹空"
-    },
-    {
       "id": "EnthusiasticHotHedgehogCeilingCat-2fthyzXOqXhEtnx_",
       "title": "金がなくてタスク進められない奴いる？？　僕です。",
       "game_name": "Escape from Tarkov",
@@ -20659,17 +20659,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/39c78e0f-7563-4597-9f57-256efcf68d5b/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "EnthusiasticHotHedgehogCeilingCat-2fthyzXOqXhEtnx_",
       "creator_name": "たけうっちゃん"
-    },
-    {
-      "id": "FaintRefinedSharkPogChamp-ZZwGAjsrms4lbBUz",
-      "title": "油断とはこういう事",
-      "game_name": "ELDEN RING",
-      "view_count": 9,
-      "created_at": "2022-02-25T04:20:43Z",
-      "duration": "0:10",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/55de41d2-693d-4208-87f7-4ab321448c4f/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "FaintRefinedSharkPogChamp-ZZwGAjsrms4lbBUz",
-      "creator_name": "虹空"
     },
     {
       "id": "HelplessLongRavenBatChest-R7M8yrhXEkar4aPa",
@@ -20760,17 +20749,6 @@
       "creator_name": "viorarara"
     },
     {
-      "id": "PiliableFrigidManateeANELE-UTHHnm0-M00B-mif",
-      "title": "敵の攻撃に心が折れてタルコフに戻ろうとするにゅーさん",
-      "game_name": "ELDEN RING",
-      "view_count": 6,
-      "created_at": "2022-02-25T01:16:16Z",
-      "duration": "0:18",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d4ee1eb2-0082-471b-9936-6d3c4a329d73/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "PiliableFrigidManateeANELE-UTHHnm0-M00B-mif",
-      "creator_name": "高橋健太郎"
-    },
-    {
       "id": "SpunkySincereSharkPlanking-NND-G_8EXnXP-71X",
       "title": "補給物資争奪戦敗退",
       "game_name": "Escape from Tarkov",
@@ -20813,17 +20791,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/069b877f-2bcd-4f28-bbd3-8fafad093fbc/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "EmpathicOptimisticToadTBTacoLeft-mdnuG0J2IR_75Ugy",
       "creator_name": "黄金律ケイド"
-    },
-    {
-      "id": "RelievedDifferentClipzNinjaGrumpy-hBix5xhHrK6YcTVg",
-      "title": "１２時間耐久いくぞぉぉぉぉ！！！！『Bits禁止』",
-      "game_name": "ELDEN RING",
-      "view_count": 5,
-      "created_at": "2022-02-25T02:23:17Z",
-      "duration": "0:29",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/855501ec-566e-42ab-9148-1c71dde66e24/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "RelievedDifferentClipzNinjaGrumpy-hBix5xhHrK6YcTVg",
-      "creator_name": "aricex3x"
     },
     {
       "id": "TalentedShakingCarrotDendiFace-vV6rbVyI9ZneYFSD",
@@ -21200,6 +21167,17 @@
       "creator_name": "虹空"
     },
     {
+      "id": "HotBoxyToadSMOrc-GX0YIeRQHUL5GmTo",
+      "title": "画面切り替わり死",
+      "game_name": "ELDEN RING",
+      "view_count": 17,
+      "created_at": "2022-02-25T05:24:13Z",
+      "duration": "0:14",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/1db5bb7e-bf87-4558-a61e-0417082dbe11/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "HotBoxyToadSMOrc-GX0YIeRQHUL5GmTo",
+      "creator_name": "虹空"
+    },
+    {
       "id": "BreakablePoliteJackalGivePLZ-NGv6nCJDvnQ2AR3V",
       "title": "メロンバン",
       "game_name": " SEKIRO: SHADOWS DIE TWICE",
@@ -21242,6 +21220,17 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/89609638-5465-435f-9821-a03c59bf3baa/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "HorribleThirstyNigiriRuleFive-A_tT41SPSBRaxwHU",
       "creator_name": "psybiman"
+    },
+    {
+      "id": "CallousInnocentHedgehogKAPOW-xhEVKz9v_V_9Quau",
+      "title": "諦める猫",
+      "game_name": "ELDEN RING",
+      "view_count": 11,
+      "created_at": "2022-02-25T04:35:19Z",
+      "duration": "0:14",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/af8f59af-264d-471c-ab06-70bf8acf1211/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "CallousInnocentHedgehogKAPOW-xhEVKz9v_V_9Quau",
+      "creator_name": "虹空"
     },
     {
       "id": "SassyHotWolverineLeeroyJenkins-jkjGRsswnAycCblW",
@@ -21308,6 +21297,17 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/08d20cf1-98d8-4071-9536-908c4e9d3d10/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "ShinyGoodChamoisBigBrother-TLe011TPAngEDbbp",
       "creator_name": "お気楽品行方正おじさん"
+    },
+    {
+      "id": "FaintRefinedSharkPogChamp-ZZwGAjsrms4lbBUz",
+      "title": "油断とはこういう事",
+      "game_name": "ELDEN RING",
+      "view_count": 9,
+      "created_at": "2022-02-25T04:20:43Z",
+      "duration": "0:10",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/55de41d2-693d-4208-87f7-4ab321448c4f/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "FaintRefinedSharkPogChamp-ZZwGAjsrms4lbBUz",
+      "creator_name": "虹空"
     },
     {
       "id": "TangentialImportantNostrilRalpherZ-oZ9MQPrmaLNhzYZh",
@@ -21475,6 +21475,17 @@
       "creator_name": "りゃんころ"
     },
     {
+      "id": "PiliableFrigidManateeANELE-UTHHnm0-M00B-mif",
+      "title": "敵の攻撃に心が折れてタルコフに戻ろうとするにゅーさん",
+      "game_name": "ELDEN RING",
+      "view_count": 6,
+      "created_at": "2022-02-25T01:16:16Z",
+      "duration": "0:18",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d4ee1eb2-0082-471b-9936-6d3c4a329d73/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "PiliableFrigidManateeANELE-UTHHnm0-M00B-mif",
+      "creator_name": "高橋健太郎"
+    },
+    {
       "id": "LachrymoseFaithfulIntern4Head-jrfUE-TWb_8c18Kc",
       "title": "ちょっと生意気かもしれませんが、Donate機能追加しました。",
       "game_name": "Escape from Tarkov",
@@ -21539,6 +21550,17 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e1df7acd-b309-4efe-be69-b0a821e787ad/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "FaintBombasticLocustBudBlast-LvfkyGP9kFhXD_B4",
       "creator_name": "psybiman"
+    },
+    {
+      "id": "RelievedDifferentClipzNinjaGrumpy-hBix5xhHrK6YcTVg",
+      "title": "１２時間耐久いくぞぉぉぉぉ！！！！『Bits禁止』",
+      "game_name": "ELDEN RING",
+      "view_count": 5,
+      "created_at": "2022-02-25T02:23:17Z",
+      "duration": "0:29",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/855501ec-566e-42ab-9148-1c71dde66e24/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "RelievedDifferentClipzNinjaGrumpy-hBix5xhHrK6YcTVg",
+      "creator_name": "aricex3x"
     },
     {
       "id": "GracefulTardyKoupreyKappaRoss-bkJ5vJ8Df_ICkMHA",
@@ -23763,17 +23785,6 @@
       "creator_name": "viorarara"
     },
     {
-      "id": "SpotlessLitigiousClipsdadTinyFace-hFeFKnoLVLToKZL3",
-      "title": "早漏",
-      "game_name": "Escape from Tarkov",
-      "view_count": 33,
-      "created_at": "2021-09-28T03:18:33Z",
-      "duration": "0:35",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/63007d74-982b-4a9d-9b76-288f6c2564c8/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "SpotlessLitigiousClipsdadTinyFace-hFeFKnoLVLToKZL3",
-      "creator_name": "viorarara"
-    },
-    {
       "id": "RefinedCallousClipsdadCorgiDerp-5Qz1JcTb0UJpRv4y",
       "title": "みんなの蟻セックスさん",
       "game_name": "Just Chatting",
@@ -23783,17 +23794,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/9236de17-03d8-401e-9e85-f1974c048a7f/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "RefinedCallousClipsdadCorgiDerp-5Qz1JcTb0UJpRv4y",
       "creator_name": "psybiman"
-    },
-    {
-      "id": "MoistFastGiraffeTwitchRaid-iElkRTM1LUr0X2Gd",
-      "title": "弾が避けてるんじゃない俺が外してるんだ",
-      "game_name": "Escape from Tarkov",
-      "view_count": 32,
-      "created_at": "2021-09-28T02:03:59Z",
-      "duration": "0:09",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2d4e0835-1d10-4967-9707-89fcb6501c95/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "MoistFastGiraffeTwitchRaid-iElkRTM1LUr0X2Gd",
-      "creator_name": "viorarara"
     },
     {
       "id": "InnocentGlutenFreeStarFeelsBadMan-s67ckOclqAra86yu",
@@ -23893,17 +23893,6 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c227a15d-61a4-4348-92c8-b07b21a8c14a/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "GlutenFreeTriangularTaroOSsloth--BhmvA63lr2bzWsv",
       "creator_name": "itowaroshi"
-    },
-    {
-      "id": "TangibleGrossShallotKevinTurtle-QbPMgyEVlLS3YlbD",
-      "title": "さよなら　にゅーーーーーさーーーーーんｗｗｗ",
-      "game_name": "Escape from Tarkov",
-      "view_count": 10,
-      "created_at": "2021-09-28T02:35:20Z",
-      "duration": "0:06",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/664373ac-ed50-4140-a05d-e0551214c7d8/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "TangibleGrossShallotKevinTurtle-QbPMgyEVlLS3YlbD",
-      "creator_name": "つぶやき男爵"
     },
     {
       "id": "ProtectiveFaithfulCiderCorgiDerp--6_9vi5DGXDy9mWx",
@@ -24035,17 +24024,6 @@
       "duration": "0:59",
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/a1d74a43-e3d6-4e7a-a994-2bab01f8a4df/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "TiredDrabPlumageItsBoshyTime-SlktAoJDc9IFDauq",
-      "creator_name": "viorarara"
-    },
-    {
-      "id": "SuccessfulHotAlpacaKlappa-hB_Gdrodm6E_tWu3",
-      "title": "ただ感じてるだけ",
-      "game_name": "Escape from Tarkov",
-      "view_count": 7,
-      "created_at": "2021-09-28T01:59:02Z",
-      "duration": "0:45",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2cec8459-950b-461a-a5d0-847180a59f09/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "SuccessfulHotAlpacaKlappa-hB_Gdrodm6E_tWu3",
       "creator_name": "viorarara"
     },
     {
@@ -24291,17 +24269,6 @@
       "creator_name": "りゃんころ"
     },
     {
-      "id": "FilthyCourageousHerbsPicoMause-Fnf_NAzuUdwC1fmI",
-      "title": "配信するたびに破産してる俺は美しい。",
-      "game_name": "Escape from Tarkov",
-      "view_count": 3,
-      "created_at": "2021-09-28T01:24:52Z",
-      "duration": "0:28",
-      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e99853b0-ad52-4739-a8d3-c1fa794c836c/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "clip_slug": "FilthyCourageousHerbsPicoMause-Fnf_NAzuUdwC1fmI",
-      "creator_name": "viorarara"
-    },
-    {
       "id": "ResourcefulSparklyHerringTwitchRPG-2snuc2s465sdfXdG",
       "title": "アイツを狩るための金策ぅぅぅぅ！！",
       "game_name": "Escape from Tarkov",
@@ -24445,6 +24412,28 @@
       "creator_name": "狐宮ゆる"
     },
     {
+      "id": "SpotlessLitigiousClipsdadTinyFace-hFeFKnoLVLToKZL3",
+      "title": "早漏",
+      "game_name": "Escape from Tarkov",
+      "view_count": 33,
+      "created_at": "2021-09-28T03:18:33Z",
+      "duration": "0:35",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/63007d74-982b-4a9d-9b76-288f6c2564c8/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "SpotlessLitigiousClipsdadTinyFace-hFeFKnoLVLToKZL3",
+      "creator_name": "viorarara"
+    },
+    {
+      "id": "MoistFastGiraffeTwitchRaid-iElkRTM1LUr0X2Gd",
+      "title": "弾が避けてるんじゃない俺が外してるんだ",
+      "game_name": "Escape from Tarkov",
+      "view_count": 32,
+      "created_at": "2021-09-28T02:03:59Z",
+      "duration": "0:09",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2d4e0835-1d10-4967-9707-89fcb6501c95/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "MoistFastGiraffeTwitchRaid-iElkRTM1LUr0X2Gd",
+      "creator_name": "viorarara"
+    },
+    {
       "id": "LazyObeseFlyLeeroyJenkins-dFx89h_NBzoz3Dyw",
       "title": "にゅーさん　　ありがとうございました。。",
       "game_name": "Escape from Tarkov",
@@ -24555,6 +24544,17 @@
       "creator_name": "inja666"
     },
     {
+      "id": "TangibleGrossShallotKevinTurtle-QbPMgyEVlLS3YlbD",
+      "title": "さよなら　にゅーーーーーさーーーーーんｗｗｗ",
+      "game_name": "Escape from Tarkov",
+      "view_count": 10,
+      "created_at": "2021-09-28T02:35:20Z",
+      "duration": "0:06",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/664373ac-ed50-4140-a05d-e0551214c7d8/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "TangibleGrossShallotKevinTurtle-QbPMgyEVlLS3YlbD",
+      "creator_name": "つぶやき男爵"
+    },
+    {
       "id": "KitschyReliableTigerPogChamp-6eef4VtIZ387RW5-",
       "title": "１８禁",
       "game_name": "Escape from Tarkov",
@@ -24652,6 +24652,17 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/3e5333f0-5687-4901-becd-4edc6279db79/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "DeadRoughPoxTheTarFu-u_sRawJ1ZlpZnynO",
       "creator_name": "inja666"
+    },
+    {
+      "id": "SuccessfulHotAlpacaKlappa-hB_Gdrodm6E_tWu3",
+      "title": "ただ感じてるだけ",
+      "game_name": "Escape from Tarkov",
+      "view_count": 7,
+      "created_at": "2021-09-28T01:59:02Z",
+      "duration": "0:45",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2cec8459-950b-461a-a5d0-847180a59f09/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "SuccessfulHotAlpacaKlappa-hB_Gdrodm6E_tWu3",
+      "creator_name": "viorarara"
     },
     {
       "id": "GorgeousBoredGerbilBigBrother-KTsWFBc8KTnCPdaT",
@@ -24938,6 +24949,17 @@
       "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/c4bdca8e-0322-4a6b-abc6-f45da5c92117/landscape/thumb/thumb-0000000000-480x272.jpg",
       "clip_slug": "DignifiedBlightedWoodpeckerCmonBruh-slNCIqsqntmdHN35",
       "creator_name": "ゆたぽん0"
+    },
+    {
+      "id": "FilthyCourageousHerbsPicoMause-Fnf_NAzuUdwC1fmI",
+      "title": "配信するたびに破産してる俺は美しい。",
+      "game_name": "Escape from Tarkov",
+      "view_count": 3,
+      "created_at": "2021-09-28T01:24:52Z",
+      "duration": "0:28",
+      "thumbnail_url": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e99853b0-ad52-4739-a8d3-c1fa794c836c/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "clip_slug": "FilthyCourageousHerbsPicoMause-Fnf_NAzuUdwC1fmI",
+      "creator_name": "viorarara"
     },
     {
       "id": "TemperedGoodMooseTheTarFu-egb9_XAFyQgOO01p",
