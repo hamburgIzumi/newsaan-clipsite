@@ -257,7 +257,7 @@
                     </div>
                     <h3 id="birthday-cake-title" class="birthday-cake-title">🎂 Happy Birthday newsaan!</h3>
                     <p id="birthday-cake-status" class="birthday-cake-status">
-                        ロウソクをクリックして火を消そう！（残り <strong id="birthday-candles-remaining">5</strong> 本）
+                        ロウソクをクリック・なぞって火を消そう！（残り <strong id="birthday-candles-remaining">--</strong> 本）
                     </p>
                 </div>
 
@@ -266,54 +266,8 @@
                     <div class="cake-ambient-glow" aria-hidden="true"></div>
 
                     <div class="birthday-cake-wrapper">
-                        <!-- 5本のロウソク -->
-                        <div class="cake-candles" id="birthday-cake-candles" role="group" aria-label="誕生日ケーキのロウソク">
-                            <button type="button" class="cake-candle candle-color-1" data-candle-index="0"
-                                aria-label="1本目のロウソクの火を消す" aria-pressed="false">
-                                <span class="candle-smoke" aria-hidden="true"></span>
-                                <span class="candle-flame" aria-hidden="true">
-                                    <span class="candle-flame-inner"></span>
-                                </span>
-                                <span class="candle-wick" aria-hidden="true"></span>
-                                <span class="candle-body" aria-hidden="true"></span>
-                            </button>
-                            <button type="button" class="cake-candle candle-color-2" data-candle-index="1"
-                                aria-label="2本目のロウソクの火を消す" aria-pressed="false">
-                                <span class="candle-smoke" aria-hidden="true"></span>
-                                <span class="candle-flame" aria-hidden="true">
-                                    <span class="candle-flame-inner"></span>
-                                </span>
-                                <span class="candle-wick" aria-hidden="true"></span>
-                                <span class="candle-body" aria-hidden="true"></span>
-                            </button>
-                            <button type="button" class="cake-candle candle-color-3" data-candle-index="2"
-                                aria-label="3本目のロウソクの火を消す" aria-pressed="false">
-                                <span class="candle-smoke" aria-hidden="true"></span>
-                                <span class="candle-flame" aria-hidden="true">
-                                    <span class="candle-flame-inner"></span>
-                                </span>
-                                <span class="candle-wick" aria-hidden="true"></span>
-                                <span class="candle-body" aria-hidden="true"></span>
-                            </button>
-                            <button type="button" class="cake-candle candle-color-4" data-candle-index="3"
-                                aria-label="4本目のロウソクの火を消す" aria-pressed="false">
-                                <span class="candle-smoke" aria-hidden="true"></span>
-                                <span class="candle-flame" aria-hidden="true">
-                                    <span class="candle-flame-inner"></span>
-                                </span>
-                                <span class="candle-wick" aria-hidden="true"></span>
-                                <span class="candle-body" aria-hidden="true"></span>
-                            </button>
-                            <button type="button" class="cake-candle candle-color-5" data-candle-index="4"
-                                aria-label="5本目のロウソクの火を消す" aria-pressed="false">
-                                <span class="candle-smoke" aria-hidden="true"></span>
-                                <span class="candle-flame" aria-hidden="true">
-                                    <span class="candle-flame-inner"></span>
-                                </span>
-                                <span class="candle-wick" aria-hidden="true"></span>
-                                <span class="candle-body" aria-hidden="true"></span>
-                            </button>
-                        </div>
+                        <!-- 西暦の下3桁+9本分のロウソクをJavaScriptで多段動的生成 -->
+                        <div class="cake-candles" id="birthday-cake-candles" role="group" aria-label="誕生日ケーキのロウソク"></div>
 
                         <!-- 苺ショートケーキ本体 -->
                         <div class="birthday-cake" aria-hidden="true">
