@@ -136,6 +136,12 @@ document.addEventListener('DOMContentLoaded', () => {
             params.set('page', currentPage.toString());
         }
 
+        // 誕生日プレビュー用パラメータがURLに付与されている場合は維持する
+        const currentParams = new URLSearchParams(window.location.search);
+        if (currentParams.has('birthday')) {
+            params.set('birthday', currentParams.get('birthday'));
+        }
+
         const queryString = params.toString();
         const newUrl = queryString ? `${window.location.pathname}?${queryString}` : window.location.pathname;
 
@@ -882,10 +888,294 @@ document.addEventListener('DOMContentLoaded', () => {
     viewGridBtn.addEventListener('click', () => setViewMode('grid'));
     viewListBtn.addEventListener('click', () => setViewMode('list'));
 
+    // --- 15. 誕生日特別演出（毎年12月25日・日本時間JST限定） ---
+
+    /**
+     * 現在が誕生日演出の対象日（日本時間12月25日）またはプレビューモードかを判定する
+     */
+    function isBirthdayMode() {
+        const params = new URLSearchParams(window.location.search);
+        const previewFlag = (params.get('birthday') || '').toLowerCase();
+
+        // URLパラメータによる明示的なON/OFF切り替え（12月25日以外での動作確認用）
+        if (previewFlag === '1' || previewFlag === 'true') {
+            return true;
+        }
+        if (previewFlag === '0' || previewFlag === 'false') {
+            return false;
+        }
+
+        // 日本時間（Asia/Tokyo）での月・日を取得して判定
+        try {
+            const parts = new Intl.DateTimeFormat('ja-JP', {
+                timeZone: 'Asia/Tokyo',
+                month: 'numeric',
+                day: 'numeric'
+            }).formatToParts(new Date());
+            const month = Number(parts.find(p => p.type === 'month')?.value);
+            const day = Number(parts.find(p => p.type === 'day')?.value);
+            return month === 12 && day === 25;
+        } catch (err) {
+            // Intl非対応環境向けのフォールバック（UTC+9計算）
+            const nowUtc = Date.now();
+            const jstDate = new Date(nowUtc + 9 * 60 * 60 * 1000);
+            return (jstDate.getUTCMonth() + 1) === 12 && jstDate.getUTCDate() === 25;
+        }
+    }
+
+    /**
+     * 誕生日演出（ロゴのデコレーション＋紙吹雪Canvas＋お祝いボタン）を初期化する
+     */
+    function initBirthdayCelebration() {
+        if (!isBirthdayMode()) {
+            return;
+        }
+
+        // 1. サイト全体に誕生日モードを適用
+        document.body.classList.add('is-birthday');
+
+        // 2. ロゴのサブテキスト・ツールチップを誕生日特別仕様へ更新
+        const headerLogo = document.querySelector('.header-logo');
+        const logoIconContainer = document.querySelector('.logo-icon-container');
+        const logoSubtext = document.getElementById('logo-subtext');
+        const celebrateBtn = document.getElementById('birthday-celebrate-btn');
+        const canvas = document.getElementById('birthday-confetti-canvas');
+
+        if (logoSubtext) {
+            logoSubtext.innerHTML = '🎂 Happy Birthday!<span class="birthday-subtext-extra"> ※パンスト着用中</span> 🎉';
+        }
+        if (headerLogo) {
+            headerLogo.title = '🎂 Happy Birthday newsaan! (クリックでお祝い紙吹雪)';
+        }
+        if (celebrateBtn) {
+            celebrateBtn.style.display = 'inline-flex';
+        }
+
+        // ロゴをぷるぷる弾ませるヘルパー関数
+        function triggerLogoBounce() {
+            if (!logoIconContainer) return;
+            logoIconContainer.classList.remove('is-celebrating');
+            // リフローを発生させてアニメーションを確実に再再生する
+            void logoIconContainer.offsetWidth;
+            logoIconContainer.classList.add('is-celebrating');
+        }
+
+        if (logoIconContainer) {
+            logoIconContainer.addEventListener('animationend', () => {
+                logoIconContainer.classList.remove('is-celebrating');
+            });
+        }
+
+        // 3. Canvasによる軽量紙吹雪（コンフェッティ）エンジン
+        if (!canvas) return;
+        const ctx = canvas.getContext('2d');
+        if (!ctx) return;
+
+        const prefersReducedMotion = window.matchMedia &&
+            window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        // サイトのパステルブルーに調和する華やかな誕生日カラーパレット
+        const confettiColors = [
+            '#fbc02d', // ゴールドイエロー
+            '#ff6b9d', // バースデーピンク
+            '#3a8cdb', // サイトメインブルー
+            '#7cb8f7', // パステルブルー
+            '#34d399', // ミントグリーン
+            '#a78bfa', // ラベンダー
+            '#fb923c'  // ウォームオレンジ
+        ];
+
+        let particles = [];
+        let animationFrameId = null;
+        let viewportWidth = window.innerWidth;
+        let viewportHeight = window.innerHeight;
+
+        // 高解像度ディスプレイ対応のキャンバスリサイズ処理
+        function resizeCanvas() {
+            viewportWidth = window.innerWidth;
+            viewportHeight = window.innerHeight;
+            const dpr = Math.min(window.devicePixelRatio || 1, 2);
+            canvas.width = Math.floor(viewportWidth * dpr);
+            canvas.height = Math.floor(viewportHeight * dpr);
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        }
+
+        resizeCanvas();
+        window.addEventListener('resize', resizeCanvas);
+
+        /**
+         * 指定位置から紙吹雪パーティクルを生成して発射する
+         */
+        function spawnConfettiBurst(originX, originY, count, angleCenter, spread) {
+            const shapes = ['rect', 'ribbon', 'circle', 'star'];
+            const maxParticles = 320;
+
+            for (let i = 0; i < count; i++) {
+                if (particles.length >= maxParticles) {
+                    particles.shift();
+                }
+                const angle = angleCenter + (Math.random() - 0.5) * spread;
+                const speed = (6 + Math.random() * 11) * (viewportWidth < 768 ? 0.85 : 1);
+                const shape = shapes[Math.floor(Math.random() * shapes.length)];
+
+                particles.push({
+                    x: originX + (Math.random() - 0.5) * 30,
+                    y: originY + (Math.random() - 0.5) * 20,
+                    vx: Math.cos(angle) * speed,
+                    vy: Math.sin(angle) * speed - (Math.random() * 2),
+                    size: shape === 'ribbon' ? 10 + Math.random() * 6 : 6 + Math.random() * 6,
+                    color: confettiColors[Math.floor(Math.random() * confettiColors.length)],
+                    shape,
+                    rotation: Math.random() * Math.PI * 2,
+                    rotationSpeed: (Math.random() - 0.5) * 0.22,
+                    tilt: Math.random() * Math.PI * 2,
+                    tiltSpeed: 0.08 + Math.random() * 0.14,
+                    gravity: 0.17 + Math.random() * 0.08,
+                    drag: 0.985,
+                    opacity: 1,
+                    life: 0,
+                    maxLife: 170 + Math.random() * 90
+                });
+            }
+
+            if (!animationFrameId) {
+                animationFrameId = requestAnimationFrame(renderConfettiLoop);
+            }
+        }
+
+        /**
+         * 星形パーティクルを描画する補助関数
+         */
+        function drawStar(context, radius) {
+            const spikes = 5;
+            const innerRadius = radius * 0.48;
+            let rot = (Math.PI / 2) * 3;
+            const step = Math.PI / spikes;
+
+            context.beginPath();
+            context.moveTo(0, -radius);
+            for (let i = 0; i < spikes; i++) {
+                context.lineTo(Math.cos(rot) * radius, Math.sin(rot) * radius);
+                rot += step;
+                context.lineTo(Math.cos(rot) * innerRadius, Math.sin(rot) * innerRadius);
+                rot += step;
+            }
+            context.closePath();
+            context.fill();
+        }
+
+        /**
+         * 紙吹雪のアニメーションループ（全粒子終了後は自動停止してCPU負荷をゼロにする）
+         */
+        function renderConfettiLoop() {
+            ctx.clearRect(0, 0, viewportWidth, viewportHeight);
+
+            for (let i = particles.length - 1; i >= 0; i--) {
+                const p = particles[i];
+                p.life += 1;
+                p.vx *= p.drag;
+                p.vy = p.vy * p.drag + p.gravity;
+                // 紙がひらひら揺れながら落ちる横揺れ表現
+                p.x += p.vx + Math.sin(p.tilt) * 0.85;
+                p.y += p.vy;
+                p.rotation += p.rotationSpeed;
+                p.tilt += p.tiltSpeed;
+
+                // 寿命終盤で滑らかにフェードアウト
+                const fadeStart = p.maxLife * 0.72;
+                if (p.life > fadeStart) {
+                    p.opacity = Math.max(0, 1 - (p.life - fadeStart) / (p.maxLife - fadeStart));
+                }
+
+                // 画面下端を超えたか寿命が尽きた粒子を除去
+                if (p.y > viewportHeight + 30 || p.life >= p.maxLife || p.opacity <= 0) {
+                    particles.splice(i, 1);
+                    continue;
+                }
+
+                ctx.save();
+                ctx.globalAlpha = p.opacity;
+                ctx.translate(p.x, p.y);
+                ctx.rotate(p.rotation);
+                // 3D風にクルクル裏返る演出
+                ctx.scale(1, Math.max(0.2, Math.abs(Math.cos(p.tilt))));
+                ctx.fillStyle = p.color;
+
+                if (p.shape === 'rect') {
+                    ctx.fillRect(-p.size / 2, -p.size * 0.35, p.size, p.size * 0.7);
+                } else if (p.shape === 'ribbon') {
+                    ctx.fillRect(-p.size / 2, -p.size * 0.18, p.size, p.size * 0.36);
+                } else if (p.shape === 'circle') {
+                    ctx.beginPath();
+                    ctx.arc(0, 0, p.size * 0.42, 0, Math.PI * 2);
+                    ctx.fill();
+                } else {
+                    drawStar(ctx, p.size * 0.55);
+                }
+
+                ctx.restore();
+            }
+
+            if (particles.length > 0) {
+                animationFrameId = requestAnimationFrame(renderConfettiLoop);
+            } else {
+                ctx.clearRect(0, 0, viewportWidth, viewportHeight);
+                animationFrameId = null;
+            }
+        }
+
+        /**
+         * 画面左右のクラッカーから一斉に紙吹雪を打ち上げる演出
+         */
+        function launchBirthdayCelebration() {
+            const perSideCount = prefersReducedMotion
+                ? 18
+                : (viewportWidth < 768 ? 38 : 60);
+
+            // 左下寄り・右下寄りから中央上方に向けて華やかに打ち上げ
+            spawnConfettiBurst(viewportWidth * 0.12, viewportHeight * 0.72, perSideCount, -Math.PI * 0.34, Math.PI * 0.42);
+            spawnConfettiBurst(viewportWidth * 0.88, viewportHeight * 0.72, perSideCount, -Math.PI * 0.66, Math.PI * 0.42);
+
+            // 上部中央からも少し遅れてひらひら舞い落とす
+            if (!prefersReducedMotion) {
+                setTimeout(() => {
+                    spawnConfettiBurst(viewportWidth * 0.5, 10, Math.round(perSideCount * 0.6), Math.PI * 0.5, Math.PI * 0.85);
+                }, 220);
+            }
+
+            triggerLogoBounce();
+        }
+
+        // お祝いボタンクリックで何度でも紙吹雪を再発射
+        if (celebrateBtn) {
+            celebrateBtn.addEventListener('click', () => {
+                celebrateBtn.classList.remove('is-popping');
+                void celebrateBtn.offsetWidth;
+                celebrateBtn.classList.add('is-popping');
+                launchBirthdayCelebration();
+            });
+        }
+
+        // ロゴクリックでもお祝い紙吹雪を発射（遊び心演出）
+        if (headerLogo) {
+            headerLogo.addEventListener('click', () => {
+                launchBirthdayCelebration();
+            });
+        }
+
+        // 初回ロード時に自動で紙吹雪を打ち上げ（「視差効果を減らす」設定時は控えめにスキップ）
+        if (!prefersReducedMotion) {
+            setTimeout(launchBirthdayCelebration, 350);
+        }
+    }
+
     // --- アプリケーションの初期起動処理 ---
     
     const savedView = localStorage.getItem('viewMode') || 'grid';
     setViewMode(savedView);
+
+    // 誕生日特別演出（12月25日またはプレビュー時のみ起動）
+    initBirthdayCelebration();
 
     // 最初のLucideアイコンの全体読み込み
     lucide.createIcons();
