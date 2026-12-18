@@ -112,6 +112,7 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 12px;
     padding: 24px 5%;
     background: rgba(242, 247, 252, 0.85);
     backdrop-filter: var(--glass-blur);
@@ -125,6 +126,22 @@ body {
     display: flex;
     align-items: center;
     gap: 12px;
+    min-width: 0;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.logo-icon-container {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
 }
 
 /* ぷるぷる震えるユーモラスなキーフレームアニメーション */
@@ -164,6 +181,7 @@ body {
     display: flex;
     flex-direction: column;
     gap: 2px;
+    min-width: 0;
 }
 
 .header-logo h1 {
@@ -1330,5 +1348,741 @@ body {
     .clips-grid.list-view .clip-sub-info {
         justify-content: space-between;
         width: 100%;
+    }
+}
+
+/* ==========================================================================
+   13. 誕生日特別演出（毎年12月25日限定）
+   ========================================================================== */
+
+/* 通常時は誕生日専用要素を非表示にする */
+.birthday-hat,
+.birthday-sparkle,
+.birthday-confetti-canvas {
+    display: none;
+}
+
+/* 紙吹雪（コンフェッティ）用オーバーレイキャンバス */
+body.is-birthday .birthday-confetti-canvas {
+    display: block;
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none; /* クリックやスクロール等の操作を妨げない */
+    z-index: 9999;
+}
+
+/* 誕生日限定: ヘッダー下部のさりげない祝福グラデーションライン */
+body.is-birthday .main-header::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -1px;
+    height: 3px;
+    background: linear-gradient(
+        90deg,
+        #7cb8f7 0%,
+        #fbc02d 25%,
+        #ff6b9d 50%,
+        #fbc02d 75%,
+        #7cb8f7 100%
+    );
+    background-size: 200% 100%;
+    animation: birthdayRibbonFlow 6s linear infinite;
+    pointer-events: none;
+}
+
+/* 誕生日限定: ロゴのクリック可能表示 */
+body.is-birthday .header-logo {
+    cursor: pointer;
+}
+
+/* 誕生日限定: パーティーハットの配置と揺れアニメーション */
+body.is-birthday .birthday-hat {
+    display: block;
+    position: absolute;
+    top: -19px;
+    left: 50%;
+    transform: translateX(-50%) rotate(-10deg);
+    transform-origin: bottom center;
+    z-index: 3;
+    pointer-events: none;
+    filter: drop-shadow(0 2px 4px rgba(44, 62, 80, 0.25));
+    animation: birthdayHatSway 3.2s ease-in-out infinite;
+}
+
+/* 誕生日限定: ロゴ周囲のキラキラ装飾 */
+body.is-birthday .birthday-sparkle {
+    display: block;
+    position: absolute;
+    font-size: 0.78rem;
+    line-height: 1;
+    z-index: 4;
+    pointer-events: none;
+    animation: birthdayTwinkle 2.2s ease-in-out infinite;
+}
+
+body.is-birthday .birthday-sparkle-1 {
+    top: -6px;
+    right: -7px;
+    animation-delay: 0s;
+}
+
+body.is-birthday .birthday-sparkle-2 {
+    bottom: -3px;
+    left: -7px;
+    font-size: 0.68rem;
+    animation-delay: 1.1s;
+}
+
+/* 誕生日限定: パンスト顔アイコンのゴールド光彩リング */
+body.is-birthday .logo-icon-img-wrapper {
+    border-color: var(--color-yellow);
+    box-shadow: 0 0 0 2px rgba(251, 192, 45, 0.25), 0 0 14px rgba(251, 192, 45, 0.55);
+    animation: birthdayRingPulse 2.8s ease-in-out infinite;
+}
+
+/* ホバー時・お祝いボタン押下時: 帽子ごとぷるぷる弾む祝福アニメーション */
+body.is-birthday .header-logo:hover .logo-icon-container,
+body.is-birthday .logo-icon-container.is-celebrating {
+    animation: jiggle 0.65s ease-in-out;
+}
+
+/* 誕生日限定: サブテキストの特別スタイル */
+body.is-birthday .logo-subtext {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+    color: #b45309;
+    background: linear-gradient(135deg, rgba(254, 243, 199, 0.95) 0%, rgba(252, 231, 243, 0.95) 100%);
+    border: 1px solid rgba(251, 192, 45, 0.6);
+    padding: 2px 8px;
+    border-radius: 999px;
+    text-shadow: none;
+    box-shadow: 0 2px 6px rgba(251, 192, 45, 0.2);
+    width: fit-content;
+    margin-top: 2px;
+}
+
+/* 誕生日限定: 「お祝いする」クラッカーボタン */
+.btn-birthday {
+    background: linear-gradient(135deg, #f59e0b 0%, #ff6b9d 100%);
+    color: #ffffff;
+    box-shadow: 0 4px 14px rgba(245, 158, 11, 0.32);
+    white-space: nowrap;
+}
+
+.btn-birthday:hover {
+    background: linear-gradient(135deg, #d97706 0%, #f43f5e 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(244, 63, 94, 0.38);
+}
+
+.btn-birthday:active {
+    transform: scale(0.95);
+}
+
+.btn-birthday.is-popping {
+    animation: birthdayBtnPop 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+/* 誕生日演出用キーフレームアニメーション */
+@keyframes birthdayRibbonFlow {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 200% 50%; }
+}
+
+@keyframes birthdayHatSway {
+    0%, 100% { transform: translateX(-50%) rotate(-10deg) translateY(0); }
+    50% { transform: translateX(-50%) rotate(-3deg) translateY(-2px); }
+}
+
+@keyframes birthdayTwinkle {
+    0%, 100% { opacity: 0.35; transform: scale(0.8) rotate(0deg); }
+    50% { opacity: 1; transform: scale(1.18) rotate(14deg); }
+}
+
+@keyframes birthdayRingPulse {
+    0%, 100% { box-shadow: 0 0 0 2px rgba(251, 192, 45, 0.25), 0 0 12px rgba(251, 192, 45, 0.45); }
+    50% { box-shadow: 0 0 0 4px rgba(255, 107, 157, 0.28), 0 0 18px rgba(251, 192, 45, 0.7); }
+}
+
+@keyframes birthdayBtnPop {
+    0% { transform: scale(1); }
+    40% { transform: scale(1.12); }
+    100% { transform: scale(1); }
+}
+
+/* スマホ幅での誕生日ヘッダー最適化（レイアウト崩れ・縦潰れ防止） */
+@media (max-width: 768px) {
+    .header-actions {
+        gap: 8px;
+    }
+
+    body.is-birthday .main-header {
+        padding: 22px 16px 14px;
+    }
+
+    body.is-birthday .logo-icon-img-wrapper {
+        width: 44px;
+        height: 44px;
+    }
+
+    body.is-birthday .birthday-hat {
+        top: -16px;
+    }
+
+    body.is-birthday .birthday-hat svg {
+        width: 26px;
+        height: 24px;
+    }
+
+    body.is-birthday .logo-subtext {
+        font-size: 0.65rem;
+        padding: 1px 7px;
+        white-space: nowrap;
+        max-width: 100%;
+    }
+}
+
+/* 狭幅スマートフォン（480px以下）ではサブテキストをコンパクト表記にして横幅オーバーを完全防止 */
+@media (max-width: 480px) {
+    body.is-birthday .header-logo {
+        gap: 10px;
+    }
+
+    body.is-birthday .logo-subtext .birthday-subtext-extra {
+        display: none;
+    }
+}
+
+/* OS設定で「視差効果を減らす」が有効な場合はアニメーションを控えめにする */
+@media (prefers-reduced-motion: reduce) {
+    body.is-birthday .main-header::after,
+    body.is-birthday .birthday-hat,
+    body.is-birthday .birthday-sparkle,
+    body.is-birthday .logo-icon-img-wrapper,
+    .candle-flame,
+    .cake-ambient-glow {
+        animation: none;
+    }
+}
+
+/* ==========================================================================
+   14. 誕生日ケーキ＆ロウソク消しモーダル（お祝いボタン押下時）
+   ========================================================================== */
+.birthday-cake-content {
+    max-width: 480px;
+    padding: 28px 24px 24px;
+    text-align: center;
+    background: linear-gradient(180deg, #ffffff 0%, #f5faff 55%, #fff8eb 100%);
+    border: 2px solid rgba(251, 192, 45, 0.45);
+    box-shadow: 0 24px 60px rgba(44, 62, 80, 0.28), 0 0 36px rgba(251, 192, 45, 0.2);
+    max-height: 92vh;
+    overflow-y: auto;
+}
+
+.birthday-cake-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.birthday-cake-avatar {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid var(--color-yellow);
+    box-shadow: 0 0 14px rgba(251, 192, 45, 0.45);
+    background: #000;
+}
+
+.birthday-cake-avatar.is-celebrating {
+    animation: jiggle 0.7s ease-in-out;
+}
+
+.birthday-cake-avatar-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top center;
+}
+
+.birthday-cake-title {
+    font-family: var(--font-display);
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--color-text-primary);
+    line-height: 1.3;
+}
+
+.birthday-cake-status {
+    font-size: 0.9rem;
+    color: var(--color-text-secondary);
+    font-weight: 500;
+}
+
+.birthday-cake-status strong {
+    color: #d97706;
+    font-weight: 800;
+}
+
+/* ケーキ配置ステージ */
+.birthday-cake-stage {
+    position: relative;
+    margin: 8px auto 16px;
+    padding: 28px 16px 20px;
+    border-radius: var(--radius-md);
+    background: radial-gradient(circle at 50% 32%, rgba(255, 243, 205, 0.85) 0%, rgba(238, 246, 255, 0.92) 72%);
+    border: 1px solid rgba(194, 224, 255, 0.85);
+    overflow: hidden;
+    transition: background 0.5s ease;
+}
+
+/* 全消火後の祝福背景 */
+.birthday-cake-stage.is-all-out {
+    background: radial-gradient(circle at 50% 35%, rgba(254, 240, 138, 0.55) 0%, rgba(252, 231, 243, 0.6) 45%, rgba(224, 242, 254, 0.9) 100%);
+}
+
+/* ロウソクの温かな光輪 */
+.cake-ambient-glow {
+    position: absolute;
+    top: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 240px;
+    height: 110px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(251, 191, 36, 0.36) 0%, rgba(251, 191, 36, 0) 70%);
+    pointer-events: none;
+    transition: opacity 0.45s ease;
+    animation: cakeGlowPulse 2.4s ease-in-out infinite;
+}
+
+.birthday-cake-stage.is-all-out .cake-ambient-glow {
+    opacity: 0;
+}
+
+.birthday-cake-wrapper {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 1;
+}
+
+/* ロウソクの多段（奥行き）配置コンテナ */
+.cake-candles {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: -6px;
+    z-index: 4;
+    touch-action: none; /* 指でなぞって消す操作時にスクロールと競合しないようにする */
+    user-select: none;
+}
+
+/* ロウソクの1段分（横並び） */
+.cake-candle-row {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 1px;
+    position: relative;
+}
+
+/* 奥の段と手前の段を立体的に重ねる */
+.cake-candle-row + .cake-candle-row {
+    margin-top: -30px;
+}
+
+/* 偶数段をわずかにずらして千鳥配置にし、奥の炎も見えやすくする */
+.cake-candle-row:nth-child(even) {
+    transform: translateX(4px);
+}
+
+/* 各ロウソクボタン（35〜40本以上でも美しく収まるスリム設計） */
+.cake-candle {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    width: 19px;
+    height: 54px;
+    padding: 0;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    transition: transform var(--transition-fast);
+    -webkit-tap-highlight-color: transparent;
+}
+
+.cake-candle:hover:not(.is-out),
+.cake-candle:focus-visible:not(.is-out) {
+    transform: translateY(-3px) scale(1.12);
+    z-index: 10;
+    outline: none;
+}
+
+.cake-candle:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 1px;
+    border-radius: 6px;
+}
+
+.cake-candle.is-out {
+    cursor: default;
+}
+
+/* ロウソクの芯 */
+.candle-wick {
+    width: 1.5px;
+    height: 5px;
+    background: #374151;
+    border-radius: 2px;
+    margin-bottom: -1px;
+    z-index: 2;
+}
+
+/* ロウソク本体（パステルストライプ柄） */
+.candle-body {
+    width: 8px;
+    height: 30px;
+    border-radius: 3px 3px 2px 2px;
+    box-shadow: inset -2px 0 0 rgba(0, 0, 0, 0.1), 0 1px 4px rgba(44, 62, 80, 0.18);
+    z-index: 2;
+}
+
+.candle-color-1 .candle-body {
+    background: repeating-linear-gradient(135deg, #ff6b9d 0 4px, #ffe4ec 4px 8px);
+}
+.candle-color-2 .candle-body {
+    background: repeating-linear-gradient(135deg, #3a8cdb 0 4px, #dbeafe 4px 8px);
+}
+.candle-color-3 .candle-body {
+    background: repeating-linear-gradient(135deg, #f59e0b 0 4px, #fef3c7 4px 8px);
+}
+.candle-color-4 .candle-body {
+    background: repeating-linear-gradient(135deg, #10b981 0 4px, #d1fae5 4px 8px);
+}
+.candle-color-5 .candle-body {
+    background: repeating-linear-gradient(135deg, #8b5cf6 0 4px, #ede9fe 4px 8px);
+}
+
+/* ロウソクの炎 */
+.candle-flame {
+    position: relative;
+    width: 10px;
+    height: 16px;
+    margin-bottom: -2px;
+    border-radius: 50% 50% 50% 50% / 65% 65% 35% 35%;
+    background: radial-gradient(circle at 50% 72%, #fffbeb 0%, #fde047 38%, #f97316 82%, rgba(239, 68, 68, 0.85) 100%);
+    box-shadow: 0 0 8px rgba(251, 191, 36, 0.88), 0 0 16px rgba(249, 115, 22, 0.45);
+    transform-origin: bottom center;
+    animation: candleFlameFlicker 0.95s ease-in-out infinite alternate;
+    transition: opacity 0.18s ease, transform 0.18s ease;
+    z-index: 3;
+}
+
+.candle-flame-inner {
+    position: absolute;
+    bottom: 2px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 4.5px;
+    height: 7.5px;
+    border-radius: 50% 50% 50% 50% / 65% 65% 35% 35%;
+    background: #ffffff;
+    opacity: 0.92;
+}
+
+/* ロウソクごとに揺れのタイミングを少しずつずらす */
+.candle-color-2 .candle-flame { animation-delay: 0.18s; }
+.candle-color-3 .candle-flame { animation-delay: 0.36s; }
+.candle-color-4 .candle-flame { animation-delay: 0.12s; }
+.candle-color-5 .candle-flame { animation-delay: 0.28s; }
+
+/* 消火状態: 炎を消す */
+.cake-candle.is-out .candle-flame {
+    opacity: 0;
+    transform: scale(0.15) translateY(6px);
+    animation: none;
+    box-shadow: none;
+}
+
+/* 消火時の白い煙 */
+.candle-smoke {
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: rgba(148, 163, 184, 0.72);
+    filter: blur(2px);
+    opacity: 0;
+    transform: translateX(-50%);
+    pointer-events: none;
+    z-index: 4;
+}
+
+.cake-candle.is-smoking .candle-smoke {
+    animation: candleSmokeRise 1.1s ease-out forwards;
+}
+
+/* 苺ショートケーキ本体（35〜40本以上のロウソクがゆったり載るワイド設計） */
+.birthday-cake {
+    position: relative;
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 2;
+}
+
+/* トップの苺デコレーション */
+.cake-toppings {
+    display: flex;
+    justify-content: space-between;
+    width: 224px;
+    margin-bottom: -10px;
+    z-index: 3;
+    pointer-events: none;
+}
+
+.cake-strawberry {
+    position: relative;
+    width: 22px;
+    height: 22px;
+    background: radial-gradient(circle at 35% 30%, #ff7b9c 0%, #ef4444 55%, #b91c1c 100%);
+    border-radius: 50% 50% 45% 45% / 60% 60% 40% 40%;
+    box-shadow: 0 2px 4px rgba(185, 28, 28, 0.28);
+}
+
+.cake-strawberry::before {
+    content: "";
+    position: absolute;
+    top: -3px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 12px;
+    height: 5px;
+    background: #22c55e;
+    border-radius: 50%;
+}
+
+/* ケーキ上部（生クリーム＆垂れデザイン） */
+.cake-tier-top {
+    position: relative;
+    width: 264px;
+    height: 28px;
+    background: linear-gradient(180deg, #ffffff 0%, #fff7ed 100%);
+    border-radius: 16px 16px 6px 6px;
+    box-shadow: 0 3px 8px rgba(44, 62, 80, 0.08);
+    z-index: 2;
+}
+
+.cake-icing-drips {
+    position: absolute;
+    left: 6px;
+    right: 6px;
+    bottom: -10px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.cake-icing-drips span {
+    width: 30px;
+    height: 16px;
+    background: #fff7ed;
+    border-radius: 0 0 14px 14px;
+    box-shadow: 0 2px 3px rgba(180, 83, 9, 0.08);
+}
+
+.cake-icing-drips span:nth-child(even) {
+    height: 21px;
+}
+
+/* ケーキ本体（スポンジ＋中間クリーム＋チョコプレート） */
+.cake-tier-body {
+    position: relative;
+    width: 254px;
+    height: 78px;
+    margin-top: -6px;
+    background: linear-gradient(180deg, #fde68a 0%, #fcd34d 100%);
+    border-radius: 4px 4px 12px 12px;
+    box-shadow: inset 0 -6px 0 rgba(217, 119, 6, 0.14), 0 8px 18px rgba(44, 62, 80, 0.14);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.cake-cream-layer {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 14px;
+    background: linear-gradient(180deg, #ffffff 0%, #ffe4e6 50%, #ffffff 100%);
+    opacity: 0.92;
+}
+
+.cake-plaque {
+    position: relative;
+    z-index: 2;
+    padding: 4px 14px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #6d3b22 0%, #4a2511 100%);
+    color: #fef3c7;
+    font-family: var(--font-display);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    border: 1.5px solid #fbc02d;
+    box-shadow: 0 3px 8px rgba(74, 37, 17, 0.3);
+}
+
+/* ケーキ皿 */
+.cake-plate {
+    width: 306px;
+    height: 16px;
+    margin-top: -4px;
+    border-radius: 50%;
+    background: linear-gradient(180deg, #e0f2fe 0%, #93c5fd 100%);
+    border: 1px solid rgba(58, 140, 219, 0.3);
+    box-shadow: 0 6px 14px rgba(58, 140, 219, 0.22);
+    z-index: 1;
+}
+
+/* 全消火時の祝福メッセージ */
+.birthday-cake-wish {
+    min-height: 24px;
+    margin-bottom: 14px;
+    font-size: 0.96rem;
+    font-weight: 700;
+    color: #be185d;
+    opacity: 0;
+    transform: translateY(6px);
+    transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+.birthday-cake-wish.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* モーダル内アクションボタン */
+.birthday-cake-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.birthday-cake-actions .btn {
+    padding: 10px 18px;
+}
+
+/* スマホ幅でもモーダル内のボタンラベルを表示する */
+.birthday-cake-actions .btn span {
+    display: inline;
+}
+
+/* ロウソク・光輪・煙アニメーション */
+@keyframes candleFlameFlicker {
+    0% { transform: scale(1) rotate(-3deg); }
+    50% { transform: scale(1.07, 0.96) rotate(2deg); }
+    100% { transform: scale(0.95, 1.08) rotate(-1deg); }
+}
+
+@keyframes cakeGlowPulse {
+    0%, 100% { opacity: 0.8; transform: translateX(-50%) scale(1); }
+    50% { opacity: 1; transform: translateX(-50%) scale(1.06); }
+}
+
+@keyframes candleSmokeRise {
+    0% {
+        opacity: 0.85;
+        transform: translate(-50%, 4px) scale(0.7);
+    }
+    55% {
+        opacity: 0.5;
+        transform: translate(calc(-50% + 7px), -18px) scale(1.55);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(calc(-50% - 5px), -38px) scale(2.3);
+    }
+}
+
+/* スマホ幅でのケーキモーダル最適化 */
+@media (max-width: 768px) {
+    .birthday-cake-content {
+        width: 94%;
+        padding: 24px 16px 20px;
+    }
+
+    .birthday-cake-title {
+        font-size: 1.18rem;
+    }
+
+    .birthday-cake-stage {
+        padding: 20px 8px 14px;
+    }
+
+    .cake-candle-row + .cake-candle-row {
+        margin-top: -26px;
+    }
+
+    .cake-candle {
+        width: 16px;
+        height: 46px;
+    }
+
+    .candle-body {
+        width: 7px;
+        height: 25px;
+    }
+
+    .candle-flame {
+        width: 9px;
+        height: 14px;
+    }
+
+    .birthday-cake {
+        width: 246px;
+    }
+
+    .cake-toppings {
+        width: 196px;
+    }
+
+    .cake-tier-top {
+        width: 234px;
+    }
+
+    .cake-tier-body {
+        width: 226px;
+        height: 70px;
+    }
+
+    .cake-plate {
+        width: 268px;
+    }
+
+    .birthday-cake-actions .btn-secondary {
+        width: auto;
+        margin-top: 0;
     }
 }

@@ -24,15 +24,48 @@
         <!-- ヘッダーセクション -->
         <header class="main-header">
             <div class="header-logo" title="※パンストを被っています">
-                <div class="logo-icon-img-wrapper">
-                    <img src="img/new1.png" alt="newsaan logo" class="logo-icon-img">
+                <div class="logo-icon-container">
+                    <!-- 誕生日限定: パーティーハット＆キラキラ装飾 (通常時は非表示) -->
+                    <span class="birthday-hat" aria-hidden="true">
+                        <svg viewBox="0 0 48 44" width="32" height="30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- ポンポン -->
+                            <circle cx="24" cy="6" r="5" fill="#fbc02d" stroke="#ffffff" stroke-width="1.5"/>
+                            <!-- ハット本体 -->
+                            <path d="M24 9L7 37C16 41 32 41 41 37L24 9Z" fill="url(#birthdayHatGrad)" stroke="#ffffff" stroke-width="1.8" stroke-linejoin="round"/>
+                            <!-- ドット柄 -->
+                            <circle cx="24" cy="21" r="2.3" fill="#fff59d"/>
+                            <circle cx="17" cy="30" r="2.2" fill="#ffffff" fill-opacity="0.9"/>
+                            <circle cx="30" cy="29" r="2.2" fill="#ff8fab"/>
+                            <circle cx="23.5" cy="33.5" r="2" fill="#80deea"/>
+                            <!-- フリル（底辺ライン） -->
+                            <path d="M7 37C16 41 32 41 41 37" stroke="#fbc02d" stroke-width="3" stroke-linecap="round"/>
+                            <defs>
+                                <linearGradient id="birthdayHatGrad" x1="24" y1="9" x2="24" y2="40" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#ff6b9d"/>
+                                    <stop offset="55%" stop-color="#7cb8f7"/>
+                                    <stop offset="100%" stop-color="#3a8cdb"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </span>
+                    <span class="birthday-sparkle birthday-sparkle-1" aria-hidden="true">✨</span>
+                    <span class="birthday-sparkle birthday-sparkle-2" aria-hidden="true">✨</span>
+                    <div class="logo-icon-img-wrapper">
+                        <img src="img/new1.png" alt="newsaan logo" class="logo-icon-img">
+                    </div>
                 </div>
                 <div class="logo-text-group">
                     <h1>newsaan <span class="accent-text">Clips</span></h1>
-                    <span class="logo-subtext">※パンスト着用中</span>
+                    <span id="logo-subtext" class="logo-subtext">※パンスト着用中</span>
                 </div>
             </div>
             <div class="header-actions">
+                <!-- 誕生日限定: 紙吹雪を再発射できるお祝いボタン (通常時は非表示) -->
+                <button id="birthday-celebrate-btn" class="btn btn-birthday" type="button" title="紙吹雪でお祝いする"
+                    style="display: none;">
+                    <i data-lucide="party-popper"></i>
+                    <span>お祝いする</span>
+                </button>
                 <a href="https://www.twitch.tv/newsaan" target="_blank" rel="noopener noreferrer"
                     class="btn btn-twitch">
                     <i data-lucide="twitch"></i>
@@ -208,7 +241,79 @@
                 </div>
             </div>
         </div>
+
+        <!-- 誕生日限定: ケーキ＆ロウソク消しモーダル -->
+        <div id="birthday-cake-modal" class="modal birthday-cake-modal" role="dialog" aria-modal="true"
+            aria-labelledby="birthday-cake-title" aria-hidden="true">
+            <div class="modal-overlay" id="birthday-cake-overlay"></div>
+            <div class="modal-content birthday-cake-content">
+                <button id="birthday-cake-close-btn" class="modal-close-btn" type="button" aria-label="ケーキモーダルを閉じる">
+                    <i data-lucide="x"></i>
+                </button>
+
+                <div class="birthday-cake-header">
+                    <div class="birthday-cake-avatar" id="birthday-cake-avatar">
+                        <img src="img/new1.png" alt="newsaan" class="birthday-cake-avatar-img">
+                    </div>
+                    <h3 id="birthday-cake-title" class="birthday-cake-title">🎂 Happy Birthday newsaan!</h3>
+                    <p id="birthday-cake-status" class="birthday-cake-status">
+                        ロウソクをクリック・なぞって火を消そう！（残り <strong id="birthday-candles-remaining">--</strong> 本）
+                    </p>
+                </div>
+
+                <!-- ケーキ＆ロウソクのインタラクティブステージ -->
+                <div class="birthday-cake-stage" id="birthday-cake-stage">
+                    <div class="cake-ambient-glow" aria-hidden="true"></div>
+
+                    <div class="birthday-cake-wrapper">
+                        <!-- 西暦の下3桁+9本分のロウソクをJavaScriptで多段動的生成 -->
+                        <div class="cake-candles" id="birthday-cake-candles" role="group" aria-label="誕生日ケーキのロウソク"></div>
+
+                        <!-- 苺ショートケーキ本体 -->
+                        <div class="birthday-cake" aria-hidden="true">
+                            <div class="cake-toppings">
+                                <span class="cake-strawberry"></span>
+                                <span class="cake-strawberry"></span>
+                                <span class="cake-strawberry"></span>
+                            </div>
+                            <div class="cake-tier-top">
+                                <div class="cake-icing-drips">
+                                    <span></span><span></span><span></span><span></span><span></span><span></span>
+                                </div>
+                            </div>
+                            <div class="cake-tier-body">
+                                <div class="cake-cream-layer"></div>
+                                <div class="cake-plaque">Happy Birthday</div>
+                            </div>
+                        </div>
+                        <div class="cake-plate" aria-hidden="true"></div>
+                    </div>
+                </div>
+
+                <!-- 祝福メッセージ（全消火後に表示） -->
+                <p id="birthday-cake-wish" class="birthday-cake-wish" aria-live="polite"></p>
+
+                <!-- モーダル操作ボタン -->
+                <div class="birthday-cake-actions">
+                    <button id="birthday-blow-all-btn" class="btn btn-birthday" type="button">
+                        <i data-lucide="wind"></i>
+                        <span>ふーっと全部消す！</span>
+                    </button>
+                    <button id="birthday-relight-btn" class="btn btn-secondary" type="button" style="display: none;">
+                        <i data-lucide="flame"></i>
+                        <span>もういちど火をつける</span>
+                    </button>
+                    <button id="birthday-more-confetti-btn" class="btn btn-birthday" type="button" style="display: none;">
+                        <i data-lucide="party-popper"></i>
+                        <span>紙吹雪を飛ばす</span>
+                    </button>
+                </div>
+            </div>
+        </div>
     </div>
+
+    <!-- 誕生日限定: 紙吹雪（コンフェッティ）アニメーション用キャンバス -->
+    <canvas id="birthday-confetti-canvas" class="birthday-confetti-canvas" aria-hidden="true"></canvas>
 
     <!-- メインロジックJavaScriptの読み込み -->
     <script src="js/app.js"></script>
