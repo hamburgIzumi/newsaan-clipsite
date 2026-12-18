@@ -141,6 +141,9 @@ document.addEventListener('DOMContentLoaded', () => {
         if (currentParams.has('birthday')) {
             params.set('birthday', currentParams.get('birthday'));
         }
+        if (currentParams.has('year')) {
+            params.set('year', currentParams.get('year'));
+        }
 
         const queryString = params.toString();
         const newUrl = queryString ? `${window.location.pathname}?${queryString}` : window.location.pathname;
@@ -1163,11 +1166,98 @@ document.addEventListener('DOMContentLoaded', () => {
         const cakeAvatar = document.getElementById('birthday-cake-avatar');
         const cakeStatus = document.getElementById('birthday-cake-status');
         const cakeStage = document.getElementById('birthday-cake-stage');
+        const cakeCandlesContainer = document.getElementById('birthday-cake-candles');
         const cakeWish = document.getElementById('birthday-cake-wish');
         const blowAllBtn = document.getElementById('birthday-blow-all-btn');
         const relightBtn = document.getElementById('birthday-relight-btn');
         const moreConfettiBtn = document.getElementById('birthday-more-confetti-btn');
-        const candleButtons = cakeModal ? Array.from(cakeModal.querySelectorAll('.cake-candle')) : [];
+
+        /**
+         * 日本時間（JST）の西暦年を取得する（テスト用に ?year=2031 指定にも対応）
+         */
+        function getBirthdayJstYear() {
+            const params = new URLSearchParams(window.location.search);
+            const overrideYear = parseInt(params.get('year'), 10);
+            if (!Number.isNaN(overrideYear) && overrideYear >= 2000 && overrideYear <= 9999) {
+                return overrideYear;
+            }
+            try {
+                const parts = new Intl.DateTimeFormat('ja-JP', {
+                    timeZone: 'Asia/Tokyo',
+                    year: 'numeric'
+                }).formatToParts(new Date());
+                const year = Number(parts.find(p => p.type === 'year')?.value);
+                if (!Number.isNaN(year) && year > 0) {
+                    return year;
+                }
+            } catch (err) {
+                // フォールバックへ
+            }
+            const jstDate = new Date(Date.now() + 9 * 60 * 60 * 1000);
+            return jstDate.getUTCFullYear();
+        }
+
+        /**
+         * ロウソク本数を算出する（西暦の下3桁 + 9本：2026年=35本、2031年=40本）
+         */
+        function getBirthdayCandleCount(year) {
+            return (year % 1000) + 9;
+        }
+
+        const totalCandleCount = getBirthdayCandleCount(getBirthdayJstYear());
+        let candleButtons = [];
+
+        /**
+         * 算出された本数分のロウソクを複数段（ひな壇状）にバランスよく動的生成する
+         */
+        function buildBirthdayCandles(count) {
+            if (!cakeCandlesContainer) return [];
+            cakeCandlesContainer.innerHTML = '';
+
+            // 1段あたり最大12本を基準に、各段の本数が均等になるよう自動分割
+            const maxPerRow = 12;
+            const rowCount = Math.max(1, Math.ceil(count / maxPerRow));
+            const basePerRow = Math.floor(count / rowCount);
+            const remainder = count % rowCount;
+
+            const createdButtons = [];
+            let candleIdx = 0;
+
+            for (let r = 0; r < rowCount; r++) {
+                const rowEl = document.createElement('div');
+                rowEl.className = 'cake-candle-row';
+                // 余りは手前側よりも奥側から順に配分して台形バランスを保つ
+                const itemsInRow = basePerRow + (r < remainder ? 1 : 0);
+
+                for (let c = 0; c < itemsInRow; c++) {
+                    const colorNum = (candleIdx % 5) + 1;
+                    const btn = document.createElement('button');
+                    btn.type = 'button';
+                    btn.className = `cake-candle candle-color-${colorNum}`;
+                    btn.dataset.candleIndex = String(candleIdx);
+                    btn.setAttribute('aria-label', `${candleIdx + 1}本目のロウソクの火を消す`);
+                    btn.setAttribute('aria-pressed', 'false');
+
+                    // 炎の揺れ位相を少しずつずらして自然なゆらめきにする
+                    const flickerDelay = ((candleIdx * 0.13) % 0.9).toFixed(2);
+                    btn.innerHTML = `
+                        <span class="candle-smoke" aria-hidden="true"></span>
+                        <span class="candle-flame" aria-hidden="true" style="animation-delay: ${flickerDelay}s;">
+                            <span class="candle-flame-inner"></span>
+                        </span>
+                        <span class="candle-wick" aria-hidden="true"></span>
+                        <span class="candle-body" aria-hidden="true"></span>
+                    `;
+                    rowEl.appendChild(btn);
+                    createdButtons.push(btn);
+                    candleIdx++;
+                }
+                cakeCandlesContainer.appendChild(rowEl);
+            }
+            return createdButtons;
+        }
+
+        candleButtons = buildBirthdayCandles(totalCandleCount);
 
         let blowAllTimers = [];
         let allCandlesOut = false;
@@ -1206,7 +1296,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 allCandlesOut = false;
                 if (cakeStage) cakeStage.classList.remove('is-all-out');
                 if (cakeStatus) {
-                    cakeStatus.innerHTML = `ロウソクをクリックして火を消そう！（残り <strong id="birthday-candles-remaining">${remaining}</strong> 本）`;
+                    cakeStatus.innerHTML = `ロウソクをクリック・なぞって火を消そう！（残り <strong id="birthday-candles-remaining">${remaining}</strong> / ${totalCandleCount} 本）`;
                 }
                 if (cakeWish) {
                     cakeWish.textContent = '';
@@ -1221,7 +1311,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 clearBlowAllTimers();
                 if (cakeStage) cakeStage.classList.add('is-all-out');
                 if (cakeStatus) {
-                    cakeStatus.textContent = 'すべてのロウソクを吹き消しました！✨';
+                    cakeStatus.textContent = `${totalCandleCount}本すべてのロウソクを吹き消しました！✨`;
                 }
                 if (cakeWish) {
                     cakeWish.textContent = '🎉 Happy Birthday newsaan! 素敵な1年になりますように！ 🎂✨';
@@ -1235,6 +1325,9 @@ document.addEventListener('DOMContentLoaded', () => {
                 launchBirthdayCelebration(true);
             }
         }
+
+        // 初期ステータスに算出本数を反映
+        updateCandlesUI();
 
         /**
          * 指定されたロウソクの火を1本消す（煙アニメーション付き）
@@ -1307,15 +1400,48 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         });
 
-        // 「ふーっと全部消す！」ボタン: 左から右へ時間差でパタパタと吹き消す
+        // マウスドラッグ・指スワイプでなぞって連続消火できる操作
+        if (cakeCandlesContainer) {
+            let isSwipingCandles = false;
+
+            const extinguishAtPoint = (clientX, clientY) => {
+                const target = document.elementFromPoint(clientX, clientY);
+                const candleBtn = target ? target.closest('.cake-candle') : null;
+                if (candleBtn) {
+                    extinguishCandle(candleBtn);
+                }
+            };
+
+            cakeCandlesContainer.addEventListener('pointerdown', (e) => {
+                isSwipingCandles = true;
+                extinguishAtPoint(e.clientX, e.clientY);
+            });
+
+            cakeCandlesContainer.addEventListener('pointermove', (e) => {
+                if (!isSwipingCandles) return;
+                extinguishAtPoint(e.clientX, e.clientY);
+            });
+
+            window.addEventListener('pointerup', () => {
+                isSwipingCandles = false;
+            });
+
+            window.addEventListener('pointercancel', () => {
+                isSwipingCandles = false;
+            });
+        }
+
+        // 「ふーっと全部消す！」ボタン: 本数に応じた爽快なテンポで順番に吹き消す
         if (blowAllBtn) {
             blowAllBtn.addEventListener('click', () => {
                 clearBlowAllTimers();
                 const litCandles = candleButtons.filter(btn => !btn.classList.contains('is-out'));
+                if (litCandles.length === 0) return;
+                const stepMs = Math.max(22, Math.min(90, Math.round(1500 / litCandles.length)));
                 litCandles.forEach((btn, idx) => {
                     const timerId = setTimeout(() => {
                         extinguishCandle(btn);
-                    }, idx * 110);
+                    }, idx * stepMs);
                     blowAllTimers.push(timerId);
                 });
             });
