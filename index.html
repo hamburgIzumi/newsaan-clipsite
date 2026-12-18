@@ -241,6 +241,121 @@
                 </div>
             </div>
         </div>
+
+        <!-- 誕生日限定: ケーキ＆ロウソク消しモーダル -->
+        <div id="birthday-cake-modal" class="modal birthday-cake-modal" role="dialog" aria-modal="true"
+            aria-labelledby="birthday-cake-title" aria-hidden="true">
+            <div class="modal-overlay" id="birthday-cake-overlay"></div>
+            <div class="modal-content birthday-cake-content">
+                <button id="birthday-cake-close-btn" class="modal-close-btn" type="button" aria-label="ケーキモーダルを閉じる">
+                    <i data-lucide="x"></i>
+                </button>
+
+                <div class="birthday-cake-header">
+                    <div class="birthday-cake-avatar" id="birthday-cake-avatar">
+                        <img src="img/new1.png" alt="newsaan" class="birthday-cake-avatar-img">
+                    </div>
+                    <h3 id="birthday-cake-title" class="birthday-cake-title">🎂 Happy Birthday newsaan!</h3>
+                    <p id="birthday-cake-status" class="birthday-cake-status">
+                        ロウソクをクリックして火を消そう！（残り <strong id="birthday-candles-remaining">5</strong> 本）
+                    </p>
+                </div>
+
+                <!-- ケーキ＆ロウソクのインタラクティブステージ -->
+                <div class="birthday-cake-stage" id="birthday-cake-stage">
+                    <div class="cake-ambient-glow" aria-hidden="true"></div>
+
+                    <div class="birthday-cake-wrapper">
+                        <!-- 5本のロウソク -->
+                        <div class="cake-candles" id="birthday-cake-candles" role="group" aria-label="誕生日ケーキのロウソク">
+                            <button type="button" class="cake-candle candle-color-1" data-candle-index="0"
+                                aria-label="1本目のロウソクの火を消す" aria-pressed="false">
+                                <span class="candle-smoke" aria-hidden="true"></span>
+                                <span class="candle-flame" aria-hidden="true">
+                                    <span class="candle-flame-inner"></span>
+                                </span>
+                                <span class="candle-wick" aria-hidden="true"></span>
+                                <span class="candle-body" aria-hidden="true"></span>
+                            </button>
+                            <button type="button" class="cake-candle candle-color-2" data-candle-index="1"
+                                aria-label="2本目のロウソクの火を消す" aria-pressed="false">
+                                <span class="candle-smoke" aria-hidden="true"></span>
+                                <span class="candle-flame" aria-hidden="true">
+                                    <span class="candle-flame-inner"></span>
+                                </span>
+                                <span class="candle-wick" aria-hidden="true"></span>
+                                <span class="candle-body" aria-hidden="true"></span>
+                            </button>
+                            <button type="button" class="cake-candle candle-color-3" data-candle-index="2"
+                                aria-label="3本目のロウソクの火を消す" aria-pressed="false">
+                                <span class="candle-smoke" aria-hidden="true"></span>
+                                <span class="candle-flame" aria-hidden="true">
+                                    <span class="candle-flame-inner"></span>
+                                </span>
+                                <span class="candle-wick" aria-hidden="true"></span>
+                                <span class="candle-body" aria-hidden="true"></span>
+                            </button>
+                            <button type="button" class="cake-candle candle-color-4" data-candle-index="3"
+                                aria-label="4本目のロウソクの火を消す" aria-pressed="false">
+                                <span class="candle-smoke" aria-hidden="true"></span>
+                                <span class="candle-flame" aria-hidden="true">
+                                    <span class="candle-flame-inner"></span>
+                                </span>
+                                <span class="candle-wick" aria-hidden="true"></span>
+                                <span class="candle-body" aria-hidden="true"></span>
+                            </button>
+                            <button type="button" class="cake-candle candle-color-5" data-candle-index="4"
+                                aria-label="5本目のロウソクの火を消す" aria-pressed="false">
+                                <span class="candle-smoke" aria-hidden="true"></span>
+                                <span class="candle-flame" aria-hidden="true">
+                                    <span class="candle-flame-inner"></span>
+                                </span>
+                                <span class="candle-wick" aria-hidden="true"></span>
+                                <span class="candle-body" aria-hidden="true"></span>
+                            </button>
+                        </div>
+
+                        <!-- 苺ショートケーキ本体 -->
+                        <div class="birthday-cake" aria-hidden="true">
+                            <div class="cake-toppings">
+                                <span class="cake-strawberry"></span>
+                                <span class="cake-strawberry"></span>
+                                <span class="cake-strawberry"></span>
+                            </div>
+                            <div class="cake-tier-top">
+                                <div class="cake-icing-drips">
+                                    <span></span><span></span><span></span><span></span><span></span><span></span>
+                                </div>
+                            </div>
+                            <div class="cake-tier-body">
+                                <div class="cake-cream-layer"></div>
+                                <div class="cake-plaque">Happy Birthday</div>
+                            </div>
+                        </div>
+                        <div class="cake-plate" aria-hidden="true"></div>
+                    </div>
+                </div>
+
+                <!-- 祝福メッセージ（全消火後に表示） -->
+                <p id="birthday-cake-wish" class="birthday-cake-wish" aria-live="polite"></p>
+
+                <!-- モーダル操作ボタン -->
+                <div class="birthday-cake-actions">
+                    <button id="birthday-blow-all-btn" class="btn btn-birthday" type="button">
+                        <i data-lucide="wind"></i>
+                        <span>ふーっと全部消す！</span>
+                    </button>
+                    <button id="birthday-relight-btn" class="btn btn-secondary" type="button" style="display: none;">
+                        <i data-lucide="flame"></i>
+                        <span>もういちど火をつける</span>
+                    </button>
+                    <button id="birthday-more-confetti-btn" class="btn btn-birthday" type="button" style="display: none;">
+                        <i data-lucide="party-popper"></i>
+                        <span>紙吹雪を飛ばす</span>
+                    </button>
+                </div>
+            </div>
+        </div>
     </div>
 
     <!-- 誕生日限定: 紙吹雪（コンフェッティ）アニメーション用キャンバス -->

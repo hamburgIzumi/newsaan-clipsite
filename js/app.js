@@ -1126,11 +1126,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
         /**
          * 画面左右のクラッカーから一斉に紙吹雪を打ち上げる演出
+         * @param {boolean} isGrandFinale 全ロウソク消火時などの特大演出フラグ
          */
-        function launchBirthdayCelebration() {
-            const perSideCount = prefersReducedMotion
+        function launchBirthdayCelebration(isGrandFinale = false) {
+            const baseCount = prefersReducedMotion
                 ? 18
                 : (viewportWidth < 768 ? 38 : 60);
+            const perSideCount = isGrandFinale ? Math.round(baseCount * 1.45) : baseCount;
 
             // 左下寄り・右下寄りから中央上方に向けて華やかに打ち上げ
             spawnConfettiBurst(viewportWidth * 0.12, viewportHeight * 0.72, perSideCount, -Math.PI * 0.34, Math.PI * 0.42);
@@ -1139,33 +1141,234 @@ document.addEventListener('DOMContentLoaded', () => {
             // 上部中央からも少し遅れてひらひら舞い落とす
             if (!prefersReducedMotion) {
                 setTimeout(() => {
-                    spawnConfettiBurst(viewportWidth * 0.5, 10, Math.round(perSideCount * 0.6), Math.PI * 0.5, Math.PI * 0.85);
+                    spawnConfettiBurst(viewportWidth * 0.5, 10, Math.round(perSideCount * 0.65), Math.PI * 0.5, Math.PI * 0.85);
                 }, 220);
+
+                // 特大フィナーレ時はさらに追加の祝福バーストを時間差で発射
+                if (isGrandFinale) {
+                    setTimeout(() => {
+                        spawnConfettiBurst(viewportWidth * 0.28, viewportHeight * 0.45, Math.round(baseCount * 0.7), -Math.PI * 0.5, Math.PI * 0.9);
+                        spawnConfettiBurst(viewportWidth * 0.72, viewportHeight * 0.45, Math.round(baseCount * 0.7), -Math.PI * 0.5, Math.PI * 0.9);
+                    }, 480);
+                }
             }
 
             triggerLogoBounce();
         }
 
-        // お祝いボタンクリックで何度でも紙吹雪を再発射
+        // 4. 誕生日ケーキ＆ロウソク消しモーダルの制御
+        const cakeModal = document.getElementById('birthday-cake-modal');
+        const cakeOverlay = document.getElementById('birthday-cake-overlay');
+        const cakeCloseBtn = document.getElementById('birthday-cake-close-btn');
+        const cakeAvatar = document.getElementById('birthday-cake-avatar');
+        const cakeStatus = document.getElementById('birthday-cake-status');
+        const cakeStage = document.getElementById('birthday-cake-stage');
+        const cakeWish = document.getElementById('birthday-cake-wish');
+        const blowAllBtn = document.getElementById('birthday-blow-all-btn');
+        const relightBtn = document.getElementById('birthday-relight-btn');
+        const moreConfettiBtn = document.getElementById('birthday-more-confetti-btn');
+        const candleButtons = cakeModal ? Array.from(cakeModal.querySelectorAll('.cake-candle')) : [];
+
+        let blowAllTimers = [];
+        let allCandlesOut = false;
+
+        /**
+         * 一括消火の待機タイマーをすべてクリアする
+         */
+        function clearBlowAllTimers() {
+            blowAllTimers.forEach(timerId => clearTimeout(timerId));
+            blowAllTimers = [];
+        }
+
+        /**
+         * モーダル内のパンスト顔アバターをぷるぷる弾ませる
+         */
+        function triggerCakeAvatarBounce() {
+            if (!cakeAvatar) return;
+            cakeAvatar.classList.remove('is-celebrating');
+            void cakeAvatar.offsetWidth;
+            cakeAvatar.classList.add('is-celebrating');
+        }
+
+        if (cakeAvatar) {
+            cakeAvatar.addEventListener('animationend', () => {
+                cakeAvatar.classList.remove('is-celebrating');
+            });
+        }
+
+        /**
+         * 残りの点灯ロウソク数に応じてUI表示を更新する
+         */
+        function updateCandlesUI() {
+            const remaining = candleButtons.filter(btn => !btn.classList.contains('is-out')).length;
+
+            if (remaining > 0) {
+                allCandlesOut = false;
+                if (cakeStage) cakeStage.classList.remove('is-all-out');
+                if (cakeStatus) {
+                    cakeStatus.innerHTML = `ロウソクをクリックして火を消そう！（残り <strong id="birthday-candles-remaining">${remaining}</strong> 本）`;
+                }
+                if (cakeWish) {
+                    cakeWish.textContent = '';
+                    cakeWish.classList.remove('is-visible');
+                }
+                if (blowAllBtn) blowAllBtn.style.display = 'inline-flex';
+                if (relightBtn) relightBtn.style.display = 'none';
+                if (moreConfettiBtn) moreConfettiBtn.style.display = 'none';
+            } else if (!allCandlesOut) {
+                // すべてのロウソクが消えた瞬間のフィナーレ演出
+                allCandlesOut = true;
+                clearBlowAllTimers();
+                if (cakeStage) cakeStage.classList.add('is-all-out');
+                if (cakeStatus) {
+                    cakeStatus.textContent = 'すべてのロウソクを吹き消しました！✨';
+                }
+                if (cakeWish) {
+                    cakeWish.textContent = '🎉 Happy Birthday newsaan! 素敵な1年になりますように！ 🎂✨';
+                    cakeWish.classList.add('is-visible');
+                }
+                if (blowAllBtn) blowAllBtn.style.display = 'none';
+                if (relightBtn) relightBtn.style.display = 'inline-flex';
+                if (moreConfettiBtn) moreConfettiBtn.style.display = 'inline-flex';
+
+                triggerCakeAvatarBounce();
+                launchBirthdayCelebration(true);
+            }
+        }
+
+        /**
+         * 指定されたロウソクの火を1本消す（煙アニメーション付き）
+         */
+        function extinguishCandle(candleBtn) {
+            if (!candleBtn || candleBtn.classList.contains('is-out')) {
+                return;
+            }
+            candleBtn.classList.add('is-out', 'is-smoking');
+            candleBtn.setAttribute('aria-pressed', 'true');
+
+            setTimeout(() => {
+                candleBtn.classList.remove('is-smoking');
+            }, 1150);
+
+            updateCandlesUI();
+        }
+
+        /**
+         * すべてのロウソクに火を灯し直して初期状態にリセットする
+         */
+        function relightAllCandles() {
+            clearBlowAllTimers();
+            allCandlesOut = false;
+            candleButtons.forEach(btn => {
+                btn.classList.remove('is-out', 'is-smoking');
+                btn.setAttribute('aria-pressed', 'false');
+            });
+            updateCandlesUI();
+        }
+
+        /**
+         * 誕生日ケーキモーダルを開く
+         */
+        function openBirthdayCakeModal() {
+            if (!cakeModal) {
+                launchBirthdayCelebration();
+                return;
+            }
+            // 動画モーダルが開いていれば先に閉じて競合を防ぐ
+            if (videoModal && videoModal.classList.contains('active')) {
+                closeVideoModal();
+            }
+            // 全消火済みだった場合はもう一度楽しめるように火をつけ直す
+            if (allCandlesOut) {
+                relightAllCandles();
+            }
+            cakeModal.classList.add('active');
+            cakeModal.setAttribute('aria-hidden', 'false');
+            document.body.style.overflow = 'hidden';
+            triggerCakeAvatarBounce();
+            launchBirthdayCelebration(false);
+        }
+
+        /**
+         * 誕生日ケーキモーダルを閉じる
+         */
+        function closeBirthdayCakeModal() {
+            if (!cakeModal || !cakeModal.classList.contains('active')) return;
+            clearBlowAllTimers();
+            cakeModal.classList.remove('active');
+            cakeModal.setAttribute('aria-hidden', 'true');
+            document.body.style.overflow = '';
+        }
+
+        // 各ロウソクのクリック／タップイベント登録
+        candleButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                extinguishCandle(btn);
+            });
+        });
+
+        // 「ふーっと全部消す！」ボタン: 左から右へ時間差でパタパタと吹き消す
+        if (blowAllBtn) {
+            blowAllBtn.addEventListener('click', () => {
+                clearBlowAllTimers();
+                const litCandles = candleButtons.filter(btn => !btn.classList.contains('is-out'));
+                litCandles.forEach((btn, idx) => {
+                    const timerId = setTimeout(() => {
+                        extinguishCandle(btn);
+                    }, idx * 110);
+                    blowAllTimers.push(timerId);
+                });
+            });
+        }
+
+        // 「もういちど火をつける」ボタン
+        if (relightBtn) {
+            relightBtn.addEventListener('click', () => {
+                relightAllCandles();
+            });
+        }
+
+        // 「紙吹雪を飛ばす」ボタン
+        if (moreConfettiBtn) {
+            moreConfettiBtn.addEventListener('click', () => {
+                triggerCakeAvatarBounce();
+                launchBirthdayCelebration(true);
+            });
+        }
+
+        // ケーキモーダルの閉じる操作（×ボタン・背景クリック・Escキー）
+        if (cakeCloseBtn) {
+            cakeCloseBtn.addEventListener('click', closeBirthdayCakeModal);
+        }
+        if (cakeOverlay) {
+            cakeOverlay.addEventListener('click', closeBirthdayCakeModal);
+        }
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && cakeModal && cakeModal.classList.contains('active')) {
+                closeBirthdayCakeModal();
+            }
+        });
+
+        // お祝いボタンクリックで誕生日ケーキモーダルを表示
         if (celebrateBtn) {
             celebrateBtn.addEventListener('click', () => {
                 celebrateBtn.classList.remove('is-popping');
                 void celebrateBtn.offsetWidth;
                 celebrateBtn.classList.add('is-popping');
-                launchBirthdayCelebration();
+                openBirthdayCakeModal();
             });
         }
 
         // ロゴクリックでもお祝い紙吹雪を発射（遊び心演出）
         if (headerLogo) {
             headerLogo.addEventListener('click', () => {
-                launchBirthdayCelebration();
+                launchBirthdayCelebration(false);
             });
         }
 
         // 初回ロード時に自動で紙吹雪を打ち上げ（「視差効果を減らす」設定時は控えめにスキップ）
         if (!prefersReducedMotion) {
-            setTimeout(launchBirthdayCelebration, 350);
+            setTimeout(() => launchBirthdayCelebration(false), 350);
         }
     }
 
